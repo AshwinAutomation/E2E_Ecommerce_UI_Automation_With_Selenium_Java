@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="6" parallel="tests" name="Failed suite [OpenCart App Test Regression Suite]" guice-stage="DEVELOPMENT" verbose="4">
+  <test thread-count="6" parallel="tests" name="Product Info PageTest(failed)" verbose="4">
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="com.qa.opencart.tests.ProductInfoPageTest">
+        <methods>
+          <include name="productInfoSetup"/>
+          <include name="setUp"/>
+          <include name="productInformstion" invocation-numbers="0"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- com.qa.opencart.tests.ProductInfoPageTest -->
+    </classes>
+  </test> <!-- Product Info PageTest(failed) -->
+  <test thread-count="6" parallel="tests" name="Register Page Test(failed)" verbose="4">
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="com.qa.opencart.tests.RegisterPageTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="validateRegisterNewUser" invocation-numbers="0 1 2 3"/>
+          <include name="registerPageSetup"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- com.qa.opencart.tests.RegisterPageTest -->
+    </classes>
+  </test> <!-- Register Page Test(failed) -->
+</suite> <!-- Failed suite [OpenCart App Test Regression Suite] -->
