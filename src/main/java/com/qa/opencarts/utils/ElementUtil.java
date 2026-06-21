@@ -262,7 +262,7 @@ public class ElementUtil {
 		try {
 			wait.until(ExpectedConditions.urlToBe(url));
 		} catch (TimeoutException e) {
-			System.out.println("expected url value : " + url + "is not present");
+			System.out.println("expected url value : " + url + " is not present");
 		}
 		return driver.getCurrentUrl();
 	}
@@ -272,7 +272,7 @@ public class ElementUtil {
 		try {
 			wait.until(ExpectedConditions.frameToBeAvailableAndSwitchToIt(expectedNoOfWindow));
 		} catch (TimeoutException e) {
-			System.out.println("expected no of windows are not correct");
+			System.out.println("expected no of windows are not correct"); 	
 		}
 		return false;
 	}
