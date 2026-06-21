@@ -15,7 +15,7 @@
     </classes>
   </test> <!-- Product Info PageTest(failed) -->
   <test thread-count="6" parallel="tests" name="Register Page Test(failed)" verbose="4">
-    <parameter name="browser" value="chrome"/>
+    <parameter name="browser" value="edge"/>
     <classes>
       <class name="com.qa.opencart.tests.RegisterPageTest">
         <methods>
