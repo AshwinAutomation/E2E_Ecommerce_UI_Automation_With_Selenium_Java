@@ -3,10 +3,13 @@ package com.qa.opencart.base;
 import java.util.Properties;
 
 import org.openqa.selenium.WebDriver;
+import org.testng.ITestResult;
+import org.testng.annotations.AfterMethod;
 import org.testng.annotations.AfterTest;
 import org.testng.annotations.BeforeTest;
+import org.testng.annotations.Listeners;
 import org.testng.annotations.Parameters;
-
+import com.aventstack.chaintest.plugins.ChainTestListener;
 import com.qa.opencart.factory.DriverFactory;
 import com.qa.opencart.pages.AccountsPage;
 import com.qa.opencart.pages.LoginPage;
@@ -15,8 +18,8 @@ import com.qa.opencart.pages.RegisterPage;
 import com.qa.opencart.pages.SearchResultsPage;
 import com.qa.opencart.pages.ShoppingCartPage;
 
+@Listeners(ChainTestListener.class) // used for chain test report
 public class BaseTest {
-
 	protected WebDriver driver;
 	DriverFactory driverfactory;
 	protected Properties prop;
@@ -39,6 +42,22 @@ public class BaseTest {
 		loginPage = new LoginPage(driver);
 	}
 
+	/*
+	 *  Used this method to attach screenshots in to chain test report
+	 * */
+	@AfterMethod
+	public void attachScreenshot(ITestResult result) {
+		//for failed test cases
+		if(!result.isSuccess()) {
+			ChainTestListener.embed(driverfactory.getScreenshotFile(), "image/png");
+		}
+		//for passed test cases
+		else {
+		ChainTestListener.embed(driverfactory.getScreenshotFile(), "image/png");
+		}
+	}
+	
+	
 	@AfterTest
 	public void tearDown() {
 		driver.quit();

@@ -80,6 +80,13 @@
 			<artifactId>opencsv</artifactId>
 			<version>5.12.0</version>
 		</dependency>
+<!--https://github.com/anshooarora/chaintest/tree/main/plugins/chaintest-testng -->
+
+<dependency>
+    <groupId>com.aventstack</groupId>
+    <artifactId>chaintest-testng</artifactId>
+    <version>1.0.12</version>
+</dependency>
 
 	</dependencies>
 

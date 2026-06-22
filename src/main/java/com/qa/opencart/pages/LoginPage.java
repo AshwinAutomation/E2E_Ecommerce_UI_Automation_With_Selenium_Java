@@ -3,6 +3,7 @@ package com.qa.opencart.pages;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 
+import com.aventstack.chaintest.plugins.ChainTestListener;
 import com.qa.opencart.constants.AppConstants;
 import com.qa.opencarts.utils.ElementUtil;
 
@@ -28,11 +29,13 @@ public class LoginPage {
 	// page methods
 	public String getLoginPageTitle() {
 		String title = elementUtli.WaitForGetTitle(AppConstants.DEFAULT_SHORT_WAIT, AppConstants.LOGIN_PAGE_TITLE);
+		ChainTestListener.log("Login Page Title :" + title);
 		return title;
 	}
 
 	public String getLoginPageURL() {
 		String pageURL = elementUtli.WaitForGetURL(AppConstants.DEFAULT_SHORT_WAIT, AppConstants.LOGIN_PAGE_URL);
+		ChainTestListener.log("Login Page pageURL :" + pageURL);
 		return pageURL;
 	}
 

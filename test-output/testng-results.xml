@@ -2,51 +2,12 @@
 <testng-results ignored="0" total="15" passed="15" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-06-21T16:28:50 IST" name="OpenCart App Test Regression Suite" finished-at="2026-06-21T16:29:20 IST" duration-ms="29638">
+  <suite started-at="2026-06-22T18:43:16 IST" name="OpenCart App Test Regression Suite" finished-at="2026-06-22T18:43:40 IST" duration-ms="23863">
     <groups>
     </groups>
-    <test started-at="2026-06-21T16:28:50 IST" name="Login Page Test_Edge" finished-at="2026-06-21T16:29:10 IST" duration-ms="19511">
+    <test started-at="2026-06-22T18:43:16 IST" name="Login Page Test_chrome" finished-at="2026-06-22T18:43:31 IST" duration-ms="15558">
       <class name="com.qa.opencart.tests.LoginPageTest">
-        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@66d18979]" started-at="2026-06-21T16:28:51 IST" name="setUp" finished-at="2026-06-21T16:29:00 IST" duration-ms="9263" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[Edge]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setUp -->
-        <test-method signature="loginPageForgotPasswordLinkValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@66d18979]" started-at="2026-06-21T16:29:00 IST" name="loginPageForgotPasswordLinkValidation" finished-at="2026-06-21T16:29:00 IST" duration-ms="114" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- loginPageForgotPasswordLinkValidation -->
-        <test-method signature="loginPageHeaderValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@66d18979]" started-at="2026-06-21T16:29:00 IST" name="loginPageHeaderValidation" finished-at="2026-06-21T16:29:00 IST" duration-ms="47" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- loginPageHeaderValidation -->
-        <test-method signature="loginPageTitleValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@66d18979]" started-at="2026-06-21T16:29:00 IST" name="loginPageTitleValidation" finished-at="2026-06-21T16:29:00 IST" duration-ms="44" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- loginPageTitleValidation -->
-        <test-method signature="loginPagerUrlValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@66d18979]" started-at="2026-06-21T16:29:00 IST" name="loginPagerUrlValidation" finished-at="2026-06-21T16:29:05 IST" duration-ms="5400" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- loginPagerUrlValidation -->
-        <test-method signature="loginTest()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@66d18979]" started-at="2026-06-21T16:29:05 IST" name="loginTest" finished-at="2026-06-21T16:29:08 IST" duration-ms="2687" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- loginTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@66d18979]" started-at="2026-06-21T16:29:08 IST" name="tearDown" finished-at="2026-06-21T16:29:10 IST" duration-ms="1855" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- com.qa.opencart.tests.LoginPageTest -->
-    </test> <!-- Login Page Test_Edge -->
-    <test started-at="2026-06-21T16:28:50 IST" name="Login Page Test_chrome" finished-at="2026-06-21T16:29:18 IST" duration-ms="27851">
-      <class name="com.qa.opencart.tests.LoginPageTest">
-        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@179ece50]" started-at="2026-06-21T16:28:51 IST" name="setUp" finished-at="2026-06-21T16:29:08 IST" duration-ms="17347" status="PASS">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0]" started-at="2026-06-22T18:43:16 IST" name="setUp" finished-at="2026-06-22T18:43:20 IST" duration-ms="4401" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -57,35 +18,184 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="loginPageForgotPasswordLinkValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@179ece50]" started-at="2026-06-21T16:29:08 IST" name="loginPageForgotPasswordLinkValidation" finished-at="2026-06-21T16:29:10 IST" duration-ms="2629" status="PASS">
+        <test-method signature="loginPageForgotPasswordLinkValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0]" started-at="2026-06-22T18:43:20 IST" name="loginPageForgotPasswordLinkValidation" finished-at="2026-06-22T18:43:21 IST" duration-ms="944" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginPageForgotPasswordLinkValidation -->
-        <test-method signature="loginPageHeaderValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@179ece50]" started-at="2026-06-21T16:29:10 IST" name="loginPageHeaderValidation" finished-at="2026-06-21T16:29:11 IST" duration-ms="54" status="PASS">
+        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0]" started-at="2026-06-22T18:43:21 IST" name="attachScreenshot" finished-at="2026-06-22T18:43:22 IST" duration-ms="594" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=loginPageForgotPasswordLinkValidation status=SUCCESS method=LoginPageTest.loginPageForgotPasswordLinkValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- attachScreenshot -->
+        <test-method signature="loginPageHeaderValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0]" started-at="2026-06-22T18:43:22 IST" name="loginPageHeaderValidation" finished-at="2026-06-22T18:43:22 IST" duration-ms="53" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginPageHeaderValidation -->
-        <test-method signature="loginPageTitleValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@179ece50]" started-at="2026-06-21T16:29:11 IST" name="loginPageTitleValidation" finished-at="2026-06-21T16:29:11 IST" duration-ms="35" status="PASS">
+        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0]" started-at="2026-06-22T18:43:22 IST" name="attachScreenshot" finished-at="2026-06-22T18:43:22 IST" duration-ms="199" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=loginPageHeaderValidation status=SUCCESS method=LoginPageTest.loginPageHeaderValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- attachScreenshot -->
+        <test-method signature="loginPageTitleValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0]" started-at="2026-06-22T18:43:22 IST" name="loginPageTitleValidation" finished-at="2026-06-22T18:43:22 IST" duration-ms="60" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginPageTitleValidation -->
-        <test-method signature="loginPagerUrlValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@179ece50]" started-at="2026-06-21T16:29:11 IST" name="loginPagerUrlValidation" finished-at="2026-06-21T16:29:16 IST" duration-ms="5223" status="PASS">
+        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0]" started-at="2026-06-22T18:43:22 IST" name="attachScreenshot" finished-at="2026-06-22T18:43:22 IST" duration-ms="300" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=loginPageTitleValidation status=SUCCESS method=LoginPageTest.loginPageTitleValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- attachScreenshot -->
+        <test-method signature="loginPagerUrlValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0]" started-at="2026-06-22T18:43:22 IST" name="loginPagerUrlValidation" finished-at="2026-06-22T18:43:28 IST" duration-ms="5502" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginPagerUrlValidation -->
-        <test-method signature="loginTest()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@179ece50]" started-at="2026-06-21T16:29:16 IST" name="loginTest" finished-at="2026-06-21T16:29:18 IST" duration-ms="1946" status="PASS">
+        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0]" started-at="2026-06-22T18:43:28 IST" name="attachScreenshot" finished-at="2026-06-22T18:43:28 IST" duration-ms="221" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=loginPagerUrlValidation status=SUCCESS method=LoginPageTest.loginPagerUrlValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- attachScreenshot -->
+        <test-method signature="loginTest()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0]" started-at="2026-06-22T18:43:28 IST" name="loginTest" finished-at="2026-06-22T18:43:30 IST" duration-ms="1967" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@179ece50]" started-at="2026-06-21T16:29:18 IST" name="tearDown" finished-at="2026-06-21T16:29:18 IST" duration-ms="564" status="PASS">
+        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0]" started-at="2026-06-22T18:43:30 IST" name="attachScreenshot" finished-at="2026-06-22T18:43:30 IST" duration-ms="227" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=loginTest status=SUCCESS method=LoginPageTest.loginTest()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- attachScreenshot -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0]" started-at="2026-06-22T18:43:30 IST" name="tearDown" finished-at="2026-06-22T18:43:31 IST" duration-ms="925" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- com.qa.opencart.tests.LoginPageTest -->
     </test> <!-- Login Page Test_chrome -->
-    <test started-at="2026-06-21T16:28:50 IST" name="Login Page Test_Firefox" finished-at="2026-06-21T16:29:20 IST" duration-ms="29638">
+    <test started-at="2026-06-22T18:43:16 IST" name="Login Page Test_Edge" finished-at="2026-06-22T18:43:32 IST" duration-ms="16352">
       <class name="com.qa.opencart.tests.LoginPageTest">
-        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@305b7c14]" started-at="2026-06-21T16:28:51 IST" name="setUp" finished-at="2026-06-21T16:29:10 IST" duration-ms="19836" status="PASS">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a]" started-at="2026-06-22T18:43:16 IST" name="setUp" finished-at="2026-06-22T18:43:20 IST" duration-ms="4401" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loginPageForgotPasswordLinkValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a]" started-at="2026-06-22T18:43:20 IST" name="loginPageForgotPasswordLinkValidation" finished-at="2026-06-22T18:43:21 IST" duration-ms="743" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginPageForgotPasswordLinkValidation -->
+        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a]" started-at="2026-06-22T18:43:21 IST" name="attachScreenshot" finished-at="2026-06-22T18:43:22 IST" duration-ms="615" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=loginPageForgotPasswordLinkValidation status=SUCCESS method=LoginPageTest.loginPageForgotPasswordLinkValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- attachScreenshot -->
+        <test-method signature="loginPageHeaderValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a]" started-at="2026-06-22T18:43:22 IST" name="loginPageHeaderValidation" finished-at="2026-06-22T18:43:22 IST" duration-ms="60" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginPageHeaderValidation -->
+        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a]" started-at="2026-06-22T18:43:22 IST" name="attachScreenshot" finished-at="2026-06-22T18:43:22 IST" duration-ms="181" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=loginPageHeaderValidation status=SUCCESS method=LoginPageTest.loginPageHeaderValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- attachScreenshot -->
+        <test-method signature="loginPageTitleValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a]" started-at="2026-06-22T18:43:22 IST" name="loginPageTitleValidation" finished-at="2026-06-22T18:43:22 IST" duration-ms="56" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginPageTitleValidation -->
+        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a]" started-at="2026-06-22T18:43:22 IST" name="attachScreenshot" finished-at="2026-06-22T18:43:22 IST" duration-ms="180" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=loginPageTitleValidation status=SUCCESS method=LoginPageTest.loginPageTitleValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- attachScreenshot -->
+        <test-method signature="loginPagerUrlValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a]" started-at="2026-06-22T18:43:22 IST" name="loginPagerUrlValidation" finished-at="2026-06-22T18:43:27 IST" duration-ms="5372" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginPagerUrlValidation -->
+        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a]" started-at="2026-06-22T18:43:27 IST" name="attachScreenshot" finished-at="2026-06-22T18:43:28 IST" duration-ms="214" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=loginPagerUrlValidation status=SUCCESS method=LoginPageTest.loginPagerUrlValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- attachScreenshot -->
+        <test-method signature="loginTest()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a]" started-at="2026-06-22T18:43:28 IST" name="loginTest" finished-at="2026-06-22T18:43:29 IST" duration-ms="1651" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a]" started-at="2026-06-22T18:43:29 IST" name="attachScreenshot" finished-at="2026-06-22T18:43:30 IST" duration-ms="185" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=loginTest status=SUCCESS method=LoginPageTest.loginTest()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- attachScreenshot -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a]" started-at="2026-06-22T18:43:30 IST" name="tearDown" finished-at="2026-06-22T18:43:32 IST" duration-ms="2500" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.qa.opencart.tests.LoginPageTest -->
+    </test> <!-- Login Page Test_Edge -->
+    <test started-at="2026-06-22T18:43:16 IST" name="Login Page Test_Firefox" finished-at="2026-06-22T18:43:40 IST" duration-ms="23863">
+      <class name="com.qa.opencart.tests.LoginPageTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59]" started-at="2026-06-22T18:43:16 IST" name="setUp" finished-at="2026-06-22T18:43:31 IST" duration-ms="15032" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -96,27 +206,82 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="loginPageForgotPasswordLinkValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@305b7c14]" started-at="2026-06-21T16:29:10 IST" name="loginPageForgotPasswordLinkValidation" finished-at="2026-06-21T16:29:11 IST" duration-ms="606" status="PASS">
+        <test-method signature="loginPageForgotPasswordLinkValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59]" started-at="2026-06-22T18:43:31 IST" name="loginPageForgotPasswordLinkValidation" finished-at="2026-06-22T18:43:31 IST" duration-ms="618" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginPageForgotPasswordLinkValidation -->
-        <test-method signature="loginPageHeaderValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@305b7c14]" started-at="2026-06-21T16:29:11 IST" name="loginPageHeaderValidation" finished-at="2026-06-21T16:29:11 IST" duration-ms="27" status="PASS">
+        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59]" started-at="2026-06-22T18:43:31 IST" name="attachScreenshot" finished-at="2026-06-22T18:43:31 IST" duration-ms="90" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=loginPageForgotPasswordLinkValidation status=SUCCESS method=LoginPageTest.loginPageForgotPasswordLinkValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- attachScreenshot -->
+        <test-method signature="loginPageHeaderValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59]" started-at="2026-06-22T18:43:31 IST" name="loginPageHeaderValidation" finished-at="2026-06-22T18:43:32 IST" duration-ms="47" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginPageHeaderValidation -->
-        <test-method signature="loginPageTitleValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@305b7c14]" started-at="2026-06-21T16:29:11 IST" name="loginPageTitleValidation" finished-at="2026-06-21T16:29:11 IST" duration-ms="14" status="PASS">
+        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59]" started-at="2026-06-22T18:43:32 IST" name="attachScreenshot" finished-at="2026-06-22T18:43:32 IST" duration-ms="97" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=loginPageHeaderValidation status=SUCCESS method=LoginPageTest.loginPageHeaderValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- attachScreenshot -->
+        <test-method signature="loginPageTitleValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59]" started-at="2026-06-22T18:43:32 IST" name="loginPageTitleValidation" finished-at="2026-06-22T18:43:32 IST" duration-ms="14" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginPageTitleValidation -->
-        <test-method signature="loginPagerUrlValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@305b7c14]" started-at="2026-06-21T16:29:11 IST" name="loginPagerUrlValidation" finished-at="2026-06-21T16:29:16 IST" duration-ms="5176" status="PASS">
+        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59]" started-at="2026-06-22T18:43:32 IST" name="attachScreenshot" finished-at="2026-06-22T18:43:32 IST" duration-ms="91" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=loginPageTitleValidation status=SUCCESS method=LoginPageTest.loginPageTitleValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- attachScreenshot -->
+        <test-method signature="loginPagerUrlValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59]" started-at="2026-06-22T18:43:32 IST" name="loginPagerUrlValidation" finished-at="2026-06-22T18:43:37 IST" duration-ms="5164" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginPagerUrlValidation -->
-        <test-method signature="loginTest()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@305b7c14]" started-at="2026-06-21T16:29:16 IST" name="loginTest" finished-at="2026-06-21T16:29:19 IST" duration-ms="2388" status="PASS">
+        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59]" started-at="2026-06-22T18:43:37 IST" name="attachScreenshot" finished-at="2026-06-22T18:43:37 IST" duration-ms="74" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=loginPagerUrlValidation status=SUCCESS method=LoginPageTest.loginPagerUrlValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- attachScreenshot -->
+        <test-method signature="loginTest()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59]" started-at="2026-06-22T18:43:37 IST" name="loginTest" finished-at="2026-06-22T18:43:38 IST" duration-ms="1260" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginTest -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@305b7c14]" started-at="2026-06-21T16:29:19 IST" name="tearDown" finished-at="2026-06-21T16:29:20 IST" duration-ms="1546" status="PASS">
+        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59]" started-at="2026-06-22T18:43:38 IST" name="attachScreenshot" finished-at="2026-06-22T18:43:38 IST" duration-ms="65" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=loginTest status=SUCCESS method=LoginPageTest.loginTest()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- attachScreenshot -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59]" started-at="2026-06-22T18:43:38 IST" name="tearDown" finished-at="2026-06-22T18:43:40 IST" duration-ms="1225" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
