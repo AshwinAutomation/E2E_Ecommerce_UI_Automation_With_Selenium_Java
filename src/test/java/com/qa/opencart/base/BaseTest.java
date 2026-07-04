@@ -7,7 +7,6 @@ import org.testng.ITestResult;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.AfterTest;
 import org.testng.annotations.BeforeTest;
-import org.testng.annotations.Listeners;
 import org.testng.annotations.Parameters;
 import com.aventstack.chaintest.plugins.ChainTestListener;
 import com.qa.opencart.factory.DriverFactory;
@@ -18,7 +17,10 @@ import com.qa.opencart.pages.RegisterPage;
 import com.qa.opencart.pages.SearchResultsPage;
 import com.qa.opencart.pages.ShoppingCartPage;
 
-@Listeners(ChainTestListener.class) // used for chain test report
+import io.qameta.allure.Description;
+
+//@Listeners(ChainTestListener.class) // used for chain test report
+//@Listeners({ChainTestListener.class, TestAllureListeners.class})
 public class BaseTest {
 	protected WebDriver driver;
 	DriverFactory driverfactory;
@@ -30,12 +32,13 @@ public class BaseTest {
 	protected ShoppingCartPage shoppingCartPage;
 	protected RegisterPage registerPage;
 
-	@Parameters({"browser"})
+	@Description("Launch Browser: {0}")
+	@Parameters({ "browser" })
 	@BeforeTest
 	public void setUp(String browserName) {
 		driverfactory = new DriverFactory();
-		prop=  driverfactory.initProp();
-		if (browserName!=null) {
+		prop = driverfactory.initProp();
+		if (browserName != null) {
 			prop.setProperty("browser", browserName);
 		}
 		driver = driverfactory.initializeDriver(prop);
@@ -43,21 +46,20 @@ public class BaseTest {
 	}
 
 	/*
-	 *  Used this method to attach screenshots in to chain test report
-	 * */
+	 * Used this method to attach screenshots in to chain test report
+	 */
 	@AfterMethod
 	public void attachScreenshot(ITestResult result) {
-		//for failed test cases
-		if(!result.isSuccess()) {
+		// for failed test cases
+		if (!result.isSuccess()) {
 			ChainTestListener.embed(driverfactory.getScreenshotFile(), "image/png");
 		}
-		//for passed test cases
+		// for passed test cases
 		else {
-		ChainTestListener.embed(driverfactory.getScreenshotFile(), "image/png");
+			// ChainTestListener.embed(driverfactory.getScreenshotFile(), "image/png");
 		}
 	}
-	
-	
+
 	@AfterTest
 	public void tearDown() {
 		driver.quit();

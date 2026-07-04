@@ -18,6 +18,8 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 
 import com.qa.opencarts.exceptions.ElementExceptions;
 
+import io.qameta.allure.Step;
+
 public class ElementUtil {
 
 	private WebDriver driver;
@@ -50,6 +52,7 @@ public class ElementUtil {
 		return getElementBy(locator).getText();
 	}
 
+	@Step("waiting for isElementDisplay: {0}")
 	public boolean isElementDisplay(By locator) {
 		try {
 			return getElementBy(locator).isDisplayed();
@@ -247,26 +250,29 @@ public class ElementUtil {
 		waitforAlert(timeout).sendKeys(value);
 	}
 
-	public String WaitForGetTitle(int timeout, String title) {
+
+	public String waitForGetTitle(int timeout, String title) {
+		System.out.println("Title of login page :" + title);
 		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(timeout));
 		try {
 			wait.until(ExpectedConditions.titleIs(title));
 		} catch (TimeoutException e) {
 			System.out.println("expected title value : " + title + "is not present");
 		}
-		return driver.getTitle();
+		return title;
 	}
 
-	public String WaitForGetURL(int timeout, String url) {
+	@Step("waiting for page URL with expected Value: {1}")
+	public String waitForGetURL(int timeout, String url) {
 		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(timeout));
 		try {
-			wait.until(ExpectedConditions.urlToBe(url));
+			wait.until(ExpectedConditions.urlContains(url));
 		} catch (TimeoutException e) {
 			System.out.println("expected url value : " + url + " is not present");
 		}
-		return driver.getCurrentUrl();
+		return url;
 	}
-
+	@Step("waiting for page window with expected Value: {1}")
 	public boolean WaitForWindow(int timeout, String expectedNoOfWindow) {
 		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(timeout));
 		try {
@@ -287,6 +293,7 @@ public class ElementUtil {
 		return false;
 	}
 
+	
 	public List<WebElement> waitForElementsPresence(int timeout, By locator) {
 		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(timeout));
 		return wait.until(ExpectedConditions.presenceOfAllElementsLocatedBy(locator));

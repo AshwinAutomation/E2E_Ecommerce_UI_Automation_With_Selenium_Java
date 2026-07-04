@@ -31,7 +31,6 @@ public class DriverFactory {
 	 * @return
 	 */
 	public WebDriver initializeDriver(Properties prop) {
-
 		String browserName = prop.getProperty("browser");
 		System.out.println("browserName :" + browserName);
 		switch (browserName.trim().toLowerCase()) {

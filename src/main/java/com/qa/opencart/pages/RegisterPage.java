@@ -35,7 +35,7 @@ public class RegisterPage {
 	 *  Register Page Method
 	 */
 	public String getRegisterPageTitle() {
-		String title = elementUtli.WaitForGetTitle(AppConstants.DEFAULT_SHORT_WAIT, AppConstants.LOGIN_PAGE_TITLE);
+		String title = elementUtli.waitForGetTitle(AppConstants.DEFAULT_SHORT_WAIT, AppConstants.LOGIN_PAGE_TITLE);
 		return title;
 	}
 	

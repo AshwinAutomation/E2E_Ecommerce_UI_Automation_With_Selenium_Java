@@ -3,14 +3,18 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.qa.opencart.tests.RegisterPageTest">
+      <class name="com.qa.opencart.tests.LoginPageTest">
         <methods>
+          <include name="loginPagerUrlValidation"/>
+          <include name="loginTest"/>
           <include name="setUp"/>
-          <include name="validateRegisterNewUser" invocation-numbers="0 1 2 3"/>
-          <include name="registerPageSetup"/>
+          <include name="loginPageHeaderValidation"/>
+          <include name="loginPageTitleValidation"/>
+          <include name="attachScreenshot"/>
+          <include name="loginPageForgotPasswordLinkValidation"/>
           <include name="tearDown"/>
         </methods>
-      </class> <!-- com.qa.opencart.tests.RegisterPageTest -->
+      </class> <!-- com.qa.opencart.tests.LoginPageTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

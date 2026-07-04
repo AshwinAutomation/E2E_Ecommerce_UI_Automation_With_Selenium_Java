@@ -25,12 +25,12 @@ public class AccountsPage {
 	private final By searchButton = By.xpath("//div[@id='search']//child::button");
 
 	public String getAccountsPageTitle() {
-		String title = elementUtli.WaitForGetTitle(AppConstants.DEFAULT_SHORT_WAIT, AppConstants.ACCOUNTS_PAGE_TITLE);
+		String title = elementUtli.waitForGetTitle(AppConstants.DEFAULT_SHORT_WAIT, AppConstants.ACCOUNTS_PAGE_TITLE);
 		return title;
 	}
 
 	public String getAccountsPageURL() {
-		String pageURL = elementUtli.WaitForGetURL(AppConstants.DEFAULT_SHORT_WAIT, AppConstants.ACCOUNTS_PAGE_URL);
+		String pageURL = elementUtli.waitForGetURL(AppConstants.DEFAULT_SHORT_WAIT, AppConstants.ACCOUNTS_PAGE_URL);
 		return pageURL;
 	}
 

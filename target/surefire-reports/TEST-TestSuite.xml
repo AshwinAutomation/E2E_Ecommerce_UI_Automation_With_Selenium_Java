@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" name="TestSuite" time="7.84" tests="51" errors="0" skipped="50" failures="1">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="D:\Software\Eclipse\eclipse\plugins\org.eclipse.m2e.maven.runtime_3.9.1100.20250811-2018\jars\plexus-classworlds-2.9.0.jar"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-17\bin"/>
+    <property name="sun.java.command" value="org.codehaus.plexus.classworlds.launcher.Launcher -B -Dstyle.color=always test"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="maven.home" value="D:\Selenium_EndToEnd_Automation\Selenium_Hybrid_Framework_Of_Ecommerce_Application\EMBEDDED"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Poojarani Das"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="jansi.mode" value="force"/>
+    <property name="java.version.date" value="2023-10-17"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-17"/>
+    <property name="file.separator" value="\"/>
+    <property name="style.color" value="always"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.9+11-LTS-201"/>
+    <property name="user.name" value="Poojarani Das"/>
+    <property name="stdout.encoding" value="UTF-8"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="guice.disable.misplaced.annotation.check" value="true"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\POOJAR~1\AppData\Local\Temp\"/>
+    <property name="java.version" value="17.0.9"/>
+    <property name="user.dir" value="D:\Selenium_EndToEnd_Automation\Selenium_Hybrid_Framework_Of_Ecommerce_Application"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="maven.multiModuleProjectDirectory" value="D:\Selenium_EndToEnd_Automation\Selenium_Hybrid_Framework_Of_Ecommerce_Application"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="m2e.build.project.data.socket.port" value="60231"/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-17\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;D:/Software/Eclipse/eclipse//plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.8.v20250724-1412/jre/bin/server;D:/Software/Eclipse/eclipse//plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.8.v20250724-1412/jre/bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Java\jdk-17\bin;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\Poojarani Das\AppData\Local\Microsoft\WindowsApps;C:\Users\Poojarani Das\AppData\Roaming\npm;C:\Users\Poojarani Das\AppData\Local\Programs\Microsoft VS Code\bin;D:\Software\Eclipse\eclipse;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="UTF-8"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="17.0.9+11-LTS-201"/>
+    <property name="classworlds.conf" value="D:\Selenium_EndToEnd_Automation\.metadata\.plugins\org.eclipse.m2e.launching\launches\m2conf6678540089465761109.tmp"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="setUp" classname="com.qa.opencart.base.BaseTest" time="4.346">
+    <failure message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;" type="org.testng.TestNGException">org.testng.TestNGException: 
+
+Parameter 'browser' is required by BeforeTest on method setUp but has not been marked @Optional or defined
+
+</failure>
+    <system-out><![CDATA[Execution Started: Surefire test
+]]></system-out>
+    <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+log4j:WARN No appenders could be found for logger (freemarker.cache).
+log4j:WARN Please initialize the log4j system properly.
+]]></system-err>
+  </testcase>
+  <testcase name="aacountsPageSetup" classname="com.qa.opencart.tests.AccountsPageTest" time="0">
+    <skipped/>
+  </testcase>
+  <testcase name="AccountsPageTitleValidation" classname="com.qa.opencart.tests.AccountsPageTest" time="0">
+    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
+    <system-out><![CDATA[Test Started: AccountsPageTitleValidation
+]]></system-out>
+  </testcase>
+  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.AccountsPageTest" time="0">
+    <skipped/>
+    <system-out><![CDATA[Test Skipped: AccountsPageTitleValidation
+]]></system-out>
+  </testcase>
+  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.AccountsPageTest" time="0">
+    <skipped/>
+    <system-out><![CDATA[Test Skipped: AccountsPagerUrlValidation
+]]></system-out>
+  </testcase>
+  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.AccountsPageTest" time="0">
+    <skipped/>
+    <system-out><![CDATA[Test Skipped: accountsPagelogoutLinkValidation
+]]></system-out>
+  </testcase>
+  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.AccountsPageTest" time="0">
+    <skipped/>
+    <system-out><![CDATA[Test Skipped: validateAccountsPageHeaders
+]]></system-out>
+  </testcase>
+  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.AccountsPageTest" time="0">
+    <skipped/>
+    <system-out><![CDATA[Test Skipped: validateSerachField
+]]></system-out>
+  </testcase>
+  <testcase name="AccountsPagerUrlValidation" classname="com.qa.opencart.tests.AccountsPageTest" time="0">
+    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
+    <system-out><![CDATA[Test Started: AccountsPagerUrlValidation
+]]></system-out>
+  </testcase>
+  <testcase name="accountsPagelogoutLinkValidation" classname="com.qa.opencart.tests.AccountsPageTest" time="0">
+    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
+    <system-out><![CDATA[Test Started: accountsPagelogoutLinkValidation
+]]></system-out>
+  </testcase>
+  <testcase name="validateAccountsPageHeaders" classname="com.qa.opencart.tests.AccountsPageTest" time="0">
+    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
+    <system-out><![CDATA[Test Started: validateAccountsPageHeaders
+]]></system-out>
+  </testcase>
+  <testcase name="validateSerachField" classname="com.qa.opencart.tests.AccountsPageTest" time="0">
+    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
+    <system-out><![CDATA[Test Started: validateSerachField
+]]></system-out>
+  </testcase>
+  <testcase name="loginPageForgotPasswordLinkValidation" classname="com.qa.opencart.tests.LoginPageTest" time="0">
+    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
+    <system-out><![CDATA[Test Started: loginPageForgotPasswordLinkValidation
+]]></system-out>
+  </testcase>
+  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.LoginPageTest" time="0">
+    <skipped/>
+    <system-out><![CDATA[Test Skipped: loginPageForgotPasswordLinkValidation
+]]></system-out>
+  </testcase>
+  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.LoginPageTest" time="0">
+    <skipped/>
+    <system-out><![CDATA[Test Skipped: loginPageHeaderValidation
+]]></system-out>
+  </testcase>
+  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.LoginPageTest" time="0">
+    <skipped/>
+    <system-out><![CDATA[Test Skipped: loginPageTitleValidation
+]]></system-out>
+  </testcase>
+  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.LoginPageTest" time="0">
+    <skipped/>
+    <system-out><![CDATA[Test Skipped: loginPagerUrlValidation
+]]></system-out>
+  </testcase>
+  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.LoginPageTest" time="0">
+    <skipped/>
+    <system-out><![CDATA[Test Skipped: loginTest
+]]></system-out>
+  </testcase>
+  <testcase name="loginPageHeaderValidation" classname="com.qa.opencart.tests.LoginPageTest" time="0">
+    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
+    <system-out><![CDATA[Test Started: loginPageHeaderValidation
+]]></system-out>
+  </testcase>
+  <testcase name="loginPageTitleValidation" classname="com.qa.opencart.tests.LoginPageTest" time="0">
+    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
+    <system-out><![CDATA[Test Started: loginPageTitleValidation
+]]></system-out>
+  </testcase>
+  <testcase name="loginPagerUrlValidation" classname="com.qa.opencart.tests.LoginPageTest" time="0">
+    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
+    <system-out><![CDATA[Test Started: loginPagerUrlValidation
+]]></system-out>
+  </testcase>
+  <testcase name="loginTest" classname="com.qa.opencart.tests.LoginPageTest" time="0">
+    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
+    <system-out><![CDATA[Test Started: loginTest
+]]></system-out>
+  </testcase>
+  <testcase name="productInfoSetup" classname="com.qa.opencart.tests.ProductInfoPageTest" time="0">
+    <skipped/>
+  </testcase>
+  <testcase name="productHeader" classname="com.qa.opencart.tests.ProductInfoPageTest" time="0">
+    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
+    <system-out><![CDATA[Test Started: productHeader
+]]></system-out>
+  </testcase>
+  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.ProductInfoPageTest" time="0">
+    <skipped/>
+    <system-out><![CDATA[Test Skipped: productHeader
+]]></system-out>
+  </testcase>
+  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.ProductInfoPageTest" time="0">
+    <skipped/>
+    <system-out><![CDATA[Test Skipped: productInfoPageImages
+]]></system-out>
+  </testcase>
+  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.ProductInfoPageTest" time="0">
+    <skipped/>
+    <system-out><![CDATA[Test Skipped: productInformstion
+]]></system-out>
+  </testcase>
+  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.ProductInfoPageTest" time="0">
+    <skipped/>
+    <system-out><![CDATA[Test Skipped: validateAddToCart
+]]></system-out>
+  </testcase>
+  <testcase name="productInfoPageImages" classname="com.qa.opencart.tests.ProductInfoPageTest" time="0">
+    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
+    <system-out><![CDATA[Test Started: productInfoPageImages
+]]></system-out>
+  </testcase>
+  <testcase name="productInformstion" classname="com.qa.opencart.tests.ProductInfoPageTest" time="0">
+    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
+    <system-out><![CDATA[Test Started: productInformstion
+]]></system-out>
+  </testcase>
+  <testcase name="validateAddToCart" classname="com.qa.opencart.tests.ProductInfoPageTest" time="0">
+    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
+    <system-out><![CDATA[Test Started: validateAddToCart
+]]></system-out>
+  </testcase>
+  <testcase name="registerPageSetup" classname="com.qa.opencart.tests.RegisterPageTest" time="0">
+    <skipped/>
+  </testcase>
+  <testcase name="validateRegisterNewUser" classname="com.qa.opencart.tests.RegisterPageTest" time="0">
+    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
+    <system-out><![CDATA[2026-07-04T17:58:38.702158400Z main ERROR Log4j API could not find a logging provider.
+Test Started: validateRegisterNewUser
+]]></system-out>
+  </testcase>
+  <testcase name="validateRegisterNewUser" classname="com.qa.opencart.tests.RegisterPageTest" time="0">
+    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
+    <system-out><![CDATA[Test Started: validateRegisterNewUser
+]]></system-out>
+  </testcase>
+  <testcase name="validateRegisterNewUser" classname="com.qa.opencart.tests.RegisterPageTest" time="0">
+    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
+    <system-out><![CDATA[Test Started: validateRegisterNewUser
+]]></system-out>
+  </testcase>
+  <testcase name="validateRegisterNewUser" classname="com.qa.opencart.tests.RegisterPageTest" time="0">
+    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
+    <system-out><![CDATA[Test Started: validateRegisterNewUser
+]]></system-out>
+  </testcase>
+  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.RegisterPageTest" time="0">
+    <skipped/>
+    <system-out><![CDATA[Test Skipped: validateRegisterNewUser
+]]></system-out>
+  </testcase>
+  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.RegisterPageTest" time="0">
+    <skipped/>
+    <system-out><![CDATA[Test Skipped: validateRegisterNewUser
+]]></system-out>
+  </testcase>
+  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.RegisterPageTest" time="0">
+    <skipped/>
+    <system-out><![CDATA[Test Skipped: validateRegisterNewUser
+]]></system-out>
+  </testcase>
+  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.RegisterPageTest" time="0">
+    <skipped/>
+    <system-out><![CDATA[Test Skipped: validateRegisterNewUser
+]]></system-out>
+  </testcase>
+  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.RegisterPageTest" time="0">
+    <skipped/>
+    <system-out><![CDATA[Test Skipped: validateRegisterPageHeader
+]]></system-out>
+  </testcase>
+  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.RegisterPageTest" time="0">
+    <skipped/>
+    <system-out><![CDATA[Test Skipped: validateRegisterPageTitle
+]]></system-out>
+  </testcase>
+  <testcase name="validateRegisterPageHeader" classname="com.qa.opencart.tests.RegisterPageTest" time="0">
+    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
+    <system-out><![CDATA[Test Started: validateRegisterPageHeader
+]]></system-out>
+  </testcase>
+  <testcase name="validateRegisterPageTitle" classname="com.qa.opencart.tests.RegisterPageTest" time="0">
+    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
+    <system-out><![CDATA[Test Started: validateRegisterPageTitle
+]]></system-out>
+  </testcase>
+  <testcase name="SearchResultSetup" classname="com.qa.opencart.tests.SearchResultsPageTest" time="0">
+    <skipped/>
+  </testcase>
+  <testcase name="searchText" classname="com.qa.opencart.tests.SearchResultsPageTest" time="0">
+    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
+    <system-out><![CDATA[Test Started: searchText
+]]></system-out>
+  </testcase>
+  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.SearchResultsPageTest" time="0">
+    <skipped/>
+    <system-out><![CDATA[Test Skipped: searchText
+]]></system-out>
+  </testcase>
+  <testcase name="ShoppingCartCheckOutSetup" classname="com.qa.opencart.tests.ShoppingCartPageTest" time="0">
+    <skipped/>
+  </testcase>
+  <testcase name="shoppingCartPageHeader" classname="com.qa.opencart.tests.ShoppingCartPageTest" time="0">
+    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
+    <system-out><![CDATA[Test Started: shoppingCartPageHeader
+]]></system-out>
+  </testcase>
+  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.ShoppingCartPageTest" time="0">
+    <skipped/>
+    <system-out><![CDATA[Test Skipped: shoppingCartPageHeader
+]]></system-out>
+  </testcase>
+  <testcase name="tearDown" classname="com.qa.opencart.base.BaseTest" time="0">
+    <skipped/>
+  </testcase>
+</testsuite>

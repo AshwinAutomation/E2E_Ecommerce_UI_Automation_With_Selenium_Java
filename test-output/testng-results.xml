@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="15" passed="15" failed="0" skipped="0">
+<testng-results ignored="0" total="10" passed="6" failed="4" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-06-22T18:43:16 IST" name="OpenCart App Test Regression Suite" finished-at="2026-06-22T18:43:40 IST" duration-ms="23863">
+  <suite started-at="2026-07-04T23:41:16 IST" name="OpenCart App Test Regression Suite" finished-at="2026-07-04T23:41:36 IST" duration-ms="19829">
     <groups>
     </groups>
-    <test started-at="2026-06-22T18:43:16 IST" name="Login Page Test_chrome" finished-at="2026-06-22T18:43:31 IST" duration-ms="15558">
+    <test started-at="2026-07-04T23:41:16 IST" name="Login Page Test_chrome" finished-at="2026-07-04T23:41:36 IST" duration-ms="19751">
       <class name="com.qa.opencart.tests.LoginPageTest">
-        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0]" started-at="2026-06-22T18:43:16 IST" name="setUp" finished-at="2026-06-22T18:43:20 IST" duration-ms="4401" status="PASS">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@4b432e53]" started-at="2026-07-04T23:41:17 IST" name="setUp" finished-at="2026-07-04T23:41:25 IST" duration-ms="8637" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -18,90 +18,195 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="loginPageForgotPasswordLinkValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0]" started-at="2026-06-22T18:43:20 IST" name="loginPageForgotPasswordLinkValidation" finished-at="2026-06-22T18:43:21 IST" duration-ms="944" status="PASS">
+        <test-method signature="loginPageForgotPasswordLinkValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@4b432e53]" started-at="2026-07-04T23:41:25 IST" name="loginPageForgotPasswordLinkValidation" finished-at="2026-07-04T23:41:26 IST" duration-ms="376" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginPageForgotPasswordLinkValidation -->
-        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0]" started-at="2026-06-22T18:43:21 IST" name="attachScreenshot" finished-at="2026-06-22T18:43:22 IST" duration-ms="594" status="PASS">
+        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@4b432e53]" started-at="2026-07-04T23:41:26 IST" name="attachScreenshot" finished-at="2026-07-04T23:41:26 IST" duration-ms="2" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=loginPageForgotPasswordLinkValidation status=SUCCESS method=LoginPageTest.loginPageForgotPasswordLinkValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0] output={null}]]]>
+                <![CDATA[[TestResult name=loginPageForgotPasswordLinkValidation status=SUCCESS method=LoginPageTest.loginPageForgotPasswordLinkValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@4b432e53] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- attachScreenshot -->
-        <test-method signature="loginPageHeaderValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0]" started-at="2026-06-22T18:43:22 IST" name="loginPageHeaderValidation" finished-at="2026-06-22T18:43:22 IST" duration-ms="53" status="PASS">
+        <test-method signature="loginPageHeaderValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@4b432e53]" started-at="2026-07-04T23:41:26 IST" name="loginPageHeaderValidation" finished-at="2026-07-04T23:41:26 IST" duration-ms="90" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"tag name","selector":"h2444"}
+  (Session info: chrome=150.0.7871.46)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [80f16c2fdcc907bfd52ede832c99dcaa, findElement {using=tag name, value=h2444}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 150.0.7871.46, chrome: {chromedriverVersion: 150.0.7871.46 (5b586c06e0d2..., userDataDir: C:\Users\POOJAR~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50183}, goog:processID: 8964, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50183/devtoo..., se:cdpVersion: 150.0.7871.46, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 80f16c2fdcc907bfd52ede832c99dcaa]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"tag name","selector":"h2444"}
+  (Session info: chrome=150.0.7871.46)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [80f16c2fdcc907bfd52ede832c99dcaa, findElement {using=tag name, value=h2444}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 150.0.7871.46, chrome: {chromedriverVersion: 150.0.7871.46 (5b586c06e0d2..., userDataDir: C:\Users\POOJAR~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50183}, goog:processID: 8964, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50183/devtoo..., se:cdpVersion: 150.0.7871.46, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 80f16c2fdcc907bfd52ede832c99dcaa
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:561)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:166)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:384)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:378)
+at com.qa.opencarts.utils.ElementUtil.getElementBy(ElementUtil.java:32)
+at com.qa.opencarts.utils.ElementUtil.isElementDisplay(ElementUtil.java:58)
+at com.qa.opencart.pages.LoginPage.isHeaderExist(LoginPage.java:60)
+at com.qa.opencart.tests.LoginPageTest.loginPageHeaderValidation(LoginPageTest.java:55)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+at java.base/java.lang.Thread.run(Thread.java:842)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginPageHeaderValidation -->
-        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0]" started-at="2026-06-22T18:43:22 IST" name="attachScreenshot" finished-at="2026-06-22T18:43:22 IST" duration-ms="199" status="PASS">
+        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@4b432e53]" started-at="2026-07-04T23:41:27 IST" name="attachScreenshot" finished-at="2026-07-04T23:41:27 IST" duration-ms="196" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=loginPageHeaderValidation status=SUCCESS method=LoginPageTest.loginPageHeaderValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0] output={null}]]]>
+                <![CDATA[[TestResult name=loginPageHeaderValidation status=FAILURE method=LoginPageTest.loginPageHeaderValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@4b432e53] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- attachScreenshot -->
-        <test-method signature="loginPageTitleValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0]" started-at="2026-06-22T18:43:22 IST" name="loginPageTitleValidation" finished-at="2026-06-22T18:43:22 IST" duration-ms="60" status="PASS">
+        <test-method signature="loginPageTitleValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@4b432e53]" started-at="2026-07-04T23:41:27 IST" name="loginPageTitleValidation" finished-at="2026-07-04T23:41:32 IST" duration-ms="5285" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [Account Login] but found [Account Login 11]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [Account Login] but found [Account Login 11]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at org.testng.Assert.assertEquals(Assert.java:666)
+at com.qa.opencart.tests.LoginPageTest.loginPageTitleValidation(LoginPageTest.java:29)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+at java.base/java.lang.Thread.run(Thread.java:842)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginPageTitleValidation -->
-        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0]" started-at="2026-06-22T18:43:22 IST" name="attachScreenshot" finished-at="2026-06-22T18:43:22 IST" duration-ms="300" status="PASS">
+        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@4b432e53]" started-at="2026-07-04T23:41:32 IST" name="attachScreenshot" finished-at="2026-07-04T23:41:33 IST" duration-ms="192" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=loginPageTitleValidation status=SUCCESS method=LoginPageTest.loginPageTitleValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0] output={null}]]]>
+                <![CDATA[[TestResult name=loginPageTitleValidation status=FAILURE method=LoginPageTest.loginPageTitleValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@4b432e53] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- attachScreenshot -->
-        <test-method signature="loginPagerUrlValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0]" started-at="2026-06-22T18:43:22 IST" name="loginPagerUrlValidation" finished-at="2026-06-22T18:43:28 IST" duration-ms="5502" status="PASS">
+        <test-method signature="loginPagerUrlValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@4b432e53]" started-at="2026-07-04T23:41:33 IST" name="loginPagerUrlValidation" finished-at="2026-07-04T23:41:33 IST" duration-ms="33" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginPagerUrlValidation -->
-        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0]" started-at="2026-06-22T18:43:28 IST" name="attachScreenshot" finished-at="2026-06-22T18:43:28 IST" duration-ms="221" status="PASS">
+        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@4b432e53]" started-at="2026-07-04T23:41:33 IST" name="attachScreenshot" finished-at="2026-07-04T23:41:33 IST" duration-ms="2" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=loginPagerUrlValidation status=SUCCESS method=LoginPageTest.loginPagerUrlValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0] output={null}]]]>
+                <![CDATA[[TestResult name=loginPagerUrlValidation status=SUCCESS method=LoginPageTest.loginPagerUrlValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@4b432e53] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- attachScreenshot -->
-        <test-method signature="loginTest()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0]" started-at="2026-06-22T18:43:28 IST" name="loginTest" finished-at="2026-06-22T18:43:30 IST" duration-ms="1967" status="PASS">
+        <test-method signature="loginTest()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@4b432e53]" started-at="2026-07-04T23:41:33 IST" name="loginTest" finished-at="2026-07-04T23:41:36 IST" duration-ms="2872" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginTest -->
-        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0]" started-at="2026-06-22T18:43:30 IST" name="attachScreenshot" finished-at="2026-06-22T18:43:30 IST" duration-ms="227" status="PASS">
+        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@4b432e53]" started-at="2026-07-04T23:41:36 IST" name="attachScreenshot" finished-at="2026-07-04T23:41:36 IST" duration-ms="0" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=loginTest status=SUCCESS method=LoginPageTest.loginTest()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0] output={null}]]]>
+                <![CDATA[[TestResult name=loginTest status=SUCCESS method=LoginPageTest.loginTest()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@4b432e53] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- attachScreenshot -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@484970b0]" started-at="2026-06-22T18:43:30 IST" name="tearDown" finished-at="2026-06-22T18:43:31 IST" duration-ms="925" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@4b432e53]" started-at="2026-07-04T23:41:36 IST" name="tearDown" finished-at="2026-07-04T23:41:36 IST" duration-ms="616" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- com.qa.opencart.tests.LoginPageTest -->
     </test> <!-- Login Page Test_chrome -->
-    <test started-at="2026-06-22T18:43:16 IST" name="Login Page Test_Edge" finished-at="2026-06-22T18:43:32 IST" duration-ms="16352">
+    <test started-at="2026-07-04T23:41:16 IST" name="Login Page Test_Edge" finished-at="2026-07-04T23:41:36 IST" duration-ms="19829">
       <class name="com.qa.opencart.tests.LoginPageTest">
-        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a]" started-at="2026-06-22T18:43:16 IST" name="setUp" finished-at="2026-06-22T18:43:20 IST" duration-ms="4401" status="PASS">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@65e22def]" started-at="2026-07-04T23:41:17 IST" name="setUp" finished-at="2026-07-04T23:41:25 IST" duration-ms="8637" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -112,180 +217,191 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="loginPageForgotPasswordLinkValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a]" started-at="2026-06-22T18:43:20 IST" name="loginPageForgotPasswordLinkValidation" finished-at="2026-06-22T18:43:21 IST" duration-ms="743" status="PASS">
+        <test-method signature="loginPageForgotPasswordLinkValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@65e22def]" started-at="2026-07-04T23:41:25 IST" name="loginPageForgotPasswordLinkValidation" finished-at="2026-07-04T23:41:26 IST" duration-ms="376" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginPageForgotPasswordLinkValidation -->
-        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a]" started-at="2026-06-22T18:43:21 IST" name="attachScreenshot" finished-at="2026-06-22T18:43:22 IST" duration-ms="615" status="PASS">
+        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@65e22def]" started-at="2026-07-04T23:41:26 IST" name="attachScreenshot" finished-at="2026-07-04T23:41:26 IST" duration-ms="4" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=loginPageForgotPasswordLinkValidation status=SUCCESS method=LoginPageTest.loginPageForgotPasswordLinkValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a] output={null}]]]>
+                <![CDATA[[TestResult name=loginPageForgotPasswordLinkValidation status=SUCCESS method=LoginPageTest.loginPageForgotPasswordLinkValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@65e22def] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- attachScreenshot -->
-        <test-method signature="loginPageHeaderValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a]" started-at="2026-06-22T18:43:22 IST" name="loginPageHeaderValidation" finished-at="2026-06-22T18:43:22 IST" duration-ms="60" status="PASS">
+        <test-method signature="loginPageHeaderValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@65e22def]" started-at="2026-07-04T23:41:26 IST" name="loginPageHeaderValidation" finished-at="2026-07-04T23:41:26 IST" duration-ms="106" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchElementException">
+            <message>
+              <![CDATA[no such element: Unable to locate element: {"method":"tag name","selector":"h2444"}
+  (Session info: MicrosoftEdge=150.0.4078.48)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.9'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [97ad3119eb8ea7f0f3a564c68f4a13bd, findElement {using=tag name, value=h2444}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 150.0.4078.48, fedcm:accounts: true, goog:processID: 16940, ms:edgeOptions: {debuggerAddress: localhost:50184}, msedge: {msedgedriverVersion: 150.0.4078.48 (6362dfa84aa4..., userDataDir: C:\Users\POOJAR~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50184/devtoo..., se:cdpVersion: 150.0.4078.48, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 97ad3119eb8ea7f0f3a564c68f4a13bd]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"tag name","selector":"h2444"}
+  (Session info: MicrosoftEdge=150.0.4078.48)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.9'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [97ad3119eb8ea7f0f3a564c68f4a13bd, findElement {using=tag name, value=h2444}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 150.0.4078.48, fedcm:accounts: true, goog:processID: 16940, ms:edgeOptions: {debuggerAddress: localhost:50184}, msedge: {msedgedriverVersion: 150.0.4078.48 (6362dfa84aa4..., userDataDir: C:\Users\POOJAR~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50184/devtoo..., se:cdpVersion: 150.0.4078.48, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 97ad3119eb8ea7f0f3a564c68f4a13bd
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
+at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:480)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:561)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:166)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:384)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:378)
+at com.qa.opencarts.utils.ElementUtil.getElementBy(ElementUtil.java:32)
+at com.qa.opencarts.utils.ElementUtil.isElementDisplay(ElementUtil.java:58)
+at com.qa.opencart.pages.LoginPage.isHeaderExist(LoginPage.java:60)
+at com.qa.opencart.tests.LoginPageTest.loginPageHeaderValidation(LoginPageTest.java:55)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+at java.base/java.lang.Thread.run(Thread.java:842)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchElementException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginPageHeaderValidation -->
-        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a]" started-at="2026-06-22T18:43:22 IST" name="attachScreenshot" finished-at="2026-06-22T18:43:22 IST" duration-ms="181" status="PASS">
+        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@65e22def]" started-at="2026-07-04T23:41:27 IST" name="attachScreenshot" finished-at="2026-07-04T23:41:27 IST" duration-ms="218" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=loginPageHeaderValidation status=SUCCESS method=LoginPageTest.loginPageHeaderValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a] output={null}]]]>
+                <![CDATA[[TestResult name=loginPageHeaderValidation status=FAILURE method=LoginPageTest.loginPageHeaderValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@65e22def] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- attachScreenshot -->
-        <test-method signature="loginPageTitleValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a]" started-at="2026-06-22T18:43:22 IST" name="loginPageTitleValidation" finished-at="2026-06-22T18:43:22 IST" duration-ms="56" status="PASS">
+        <test-method signature="loginPageTitleValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@65e22def]" started-at="2026-07-04T23:41:27 IST" name="loginPageTitleValidation" finished-at="2026-07-04T23:41:32 IST" duration-ms="5260" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[expected [Account Login] but found [Account Login 11]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: expected [Account Login] but found [Account Login 11]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at org.testng.Assert.assertEquals(Assert.java:666)
+at com.qa.opencart.tests.LoginPageTest.loginPageTitleValidation(LoginPageTest.java:29)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+at java.base/java.lang.Thread.run(Thread.java:842)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginPageTitleValidation -->
-        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a]" started-at="2026-06-22T18:43:22 IST" name="attachScreenshot" finished-at="2026-06-22T18:43:22 IST" duration-ms="180" status="PASS">
+        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@65e22def]" started-at="2026-07-04T23:41:32 IST" name="attachScreenshot" finished-at="2026-07-04T23:41:33 IST" duration-ms="186" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=loginPageTitleValidation status=SUCCESS method=LoginPageTest.loginPageTitleValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a] output={null}]]]>
+                <![CDATA[[TestResult name=loginPageTitleValidation status=FAILURE method=LoginPageTest.loginPageTitleValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@65e22def] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- attachScreenshot -->
-        <test-method signature="loginPagerUrlValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a]" started-at="2026-06-22T18:43:22 IST" name="loginPagerUrlValidation" finished-at="2026-06-22T18:43:27 IST" duration-ms="5372" status="PASS">
+        <test-method signature="loginPagerUrlValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@65e22def]" started-at="2026-07-04T23:41:33 IST" name="loginPagerUrlValidation" finished-at="2026-07-04T23:41:33 IST" duration-ms="32" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginPagerUrlValidation -->
-        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a]" started-at="2026-06-22T18:43:27 IST" name="attachScreenshot" finished-at="2026-06-22T18:43:28 IST" duration-ms="214" status="PASS">
+        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@65e22def]" started-at="2026-07-04T23:41:33 IST" name="attachScreenshot" finished-at="2026-07-04T23:41:33 IST" duration-ms="1" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=loginPagerUrlValidation status=SUCCESS method=LoginPageTest.loginPagerUrlValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a] output={null}]]]>
+                <![CDATA[[TestResult name=loginPagerUrlValidation status=SUCCESS method=LoginPageTest.loginPagerUrlValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@65e22def] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- attachScreenshot -->
-        <test-method signature="loginTest()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a]" started-at="2026-06-22T18:43:28 IST" name="loginTest" finished-at="2026-06-22T18:43:29 IST" duration-ms="1651" status="PASS">
+        <test-method signature="loginTest()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@65e22def]" started-at="2026-07-04T23:41:33 IST" name="loginTest" finished-at="2026-07-04T23:41:36 IST" duration-ms="2848" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginTest -->
-        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a]" started-at="2026-06-22T18:43:29 IST" name="attachScreenshot" finished-at="2026-06-22T18:43:30 IST" duration-ms="185" status="PASS">
+        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@65e22def]" started-at="2026-07-04T23:41:36 IST" name="attachScreenshot" finished-at="2026-07-04T23:41:36 IST" duration-ms="2" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=loginTest status=SUCCESS method=LoginPageTest.loginTest()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a] output={null}]]]>
+                <![CDATA[[TestResult name=loginTest status=SUCCESS method=LoginPageTest.loginTest()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@65e22def] output={null}]]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- attachScreenshot -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@6581dc0a]" started-at="2026-06-22T18:43:30 IST" name="tearDown" finished-at="2026-06-22T18:43:32 IST" duration-ms="2500" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@65e22def]" started-at="2026-07-04T23:41:36 IST" name="tearDown" finished-at="2026-07-04T23:41:36 IST" duration-ms="694" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- com.qa.opencart.tests.LoginPageTest -->
     </test> <!-- Login Page Test_Edge -->
-    <test started-at="2026-06-22T18:43:16 IST" name="Login Page Test_Firefox" finished-at="2026-06-22T18:43:40 IST" duration-ms="23863">
-      <class name="com.qa.opencart.tests.LoginPageTest">
-        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59]" started-at="2026-06-22T18:43:16 IST" name="setUp" finished-at="2026-06-22T18:43:31 IST" duration-ms="15032" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[firefox]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- setUp -->
-        <test-method signature="loginPageForgotPasswordLinkValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59]" started-at="2026-06-22T18:43:31 IST" name="loginPageForgotPasswordLinkValidation" finished-at="2026-06-22T18:43:31 IST" duration-ms="618" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- loginPageForgotPasswordLinkValidation -->
-        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59]" started-at="2026-06-22T18:43:31 IST" name="attachScreenshot" finished-at="2026-06-22T18:43:31 IST" duration-ms="90" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[[TestResult name=loginPageForgotPasswordLinkValidation status=SUCCESS method=LoginPageTest.loginPageForgotPasswordLinkValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59] output={null}]]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- attachScreenshot -->
-        <test-method signature="loginPageHeaderValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59]" started-at="2026-06-22T18:43:31 IST" name="loginPageHeaderValidation" finished-at="2026-06-22T18:43:32 IST" duration-ms="47" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- loginPageHeaderValidation -->
-        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59]" started-at="2026-06-22T18:43:32 IST" name="attachScreenshot" finished-at="2026-06-22T18:43:32 IST" duration-ms="97" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[[TestResult name=loginPageHeaderValidation status=SUCCESS method=LoginPageTest.loginPageHeaderValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59] output={null}]]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- attachScreenshot -->
-        <test-method signature="loginPageTitleValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59]" started-at="2026-06-22T18:43:32 IST" name="loginPageTitleValidation" finished-at="2026-06-22T18:43:32 IST" duration-ms="14" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- loginPageTitleValidation -->
-        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59]" started-at="2026-06-22T18:43:32 IST" name="attachScreenshot" finished-at="2026-06-22T18:43:32 IST" duration-ms="91" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[[TestResult name=loginPageTitleValidation status=SUCCESS method=LoginPageTest.loginPageTitleValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59] output={null}]]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- attachScreenshot -->
-        <test-method signature="loginPagerUrlValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59]" started-at="2026-06-22T18:43:32 IST" name="loginPagerUrlValidation" finished-at="2026-06-22T18:43:37 IST" duration-ms="5164" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- loginPagerUrlValidation -->
-        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59]" started-at="2026-06-22T18:43:37 IST" name="attachScreenshot" finished-at="2026-06-22T18:43:37 IST" duration-ms="74" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[[TestResult name=loginPagerUrlValidation status=SUCCESS method=LoginPageTest.loginPagerUrlValidation()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59] output={null}]]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- attachScreenshot -->
-        <test-method signature="loginTest()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59]" started-at="2026-06-22T18:43:37 IST" name="loginTest" finished-at="2026-06-22T18:43:38 IST" duration-ms="1260" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- loginTest -->
-        <test-method is-config="true" signature="attachScreenshot(org.testng.ITestResult)[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59]" started-at="2026-06-22T18:43:38 IST" name="attachScreenshot" finished-at="2026-06-22T18:43:38 IST" duration-ms="65" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[[TestResult name=loginTest status=SUCCESS method=LoginPageTest.loginTest()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59] output={null}]]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- attachScreenshot -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@1e097d59]" started-at="2026-06-22T18:43:38 IST" name="tearDown" finished-at="2026-06-22T18:43:40 IST" duration-ms="1225" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- tearDown -->
-      </class> <!-- com.qa.opencart.tests.LoginPageTest -->
-    </test> <!-- Login Page Test_Firefox -->
   </suite> <!-- OpenCart App Test Regression Suite -->
 </testng-results>
