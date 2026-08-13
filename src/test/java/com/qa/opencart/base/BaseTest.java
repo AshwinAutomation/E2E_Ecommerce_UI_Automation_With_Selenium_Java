@@ -7,6 +7,7 @@ import org.testng.ITestResult;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.AfterTest;
 import org.testng.annotations.BeforeTest;
+import org.testng.annotations.Optional;
 import org.testng.annotations.Parameters;
 import com.aventstack.chaintest.plugins.ChainTestListener;
 import com.qa.opencart.factory.DriverFactory;
@@ -35,7 +36,7 @@ public class BaseTest {
 	@Description("Launch Browser: {0}")
 	@Parameters({ "browser" })
 	@BeforeTest
-	public void setUp(String browserName) {
+	public void setUp(@Optional("chrome") String browserName) {
 		driverfactory = new DriverFactory();
 		prop = driverfactory.initProp();
 		if (browserName != null) {

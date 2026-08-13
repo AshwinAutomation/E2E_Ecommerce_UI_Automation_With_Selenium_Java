@@ -1,6 +1,7 @@
 D:\Selenium_EndToEnd_Automation\Selenium_Hybrid_Framework_Of_Ecommerce_Application\src\main\java\com\qa\opencart\constants\AppConstants.java
 D:\Selenium_EndToEnd_Automation\Selenium_Hybrid_Framework_Of_Ecommerce_Application\src\main\java\com\qa\opencart\errors\AppError.java
 D:\Selenium_EndToEnd_Automation\Selenium_Hybrid_Framework_Of_Ecommerce_Application\src\main\java\com\qa\opencart\factory\DriverFactory.java
+D:\Selenium_EndToEnd_Automation\Selenium_Hybrid_Framework_Of_Ecommerce_Application\src\main\java\com\qa\opencart\factory\OptionsManager.java
 D:\Selenium_EndToEnd_Automation\Selenium_Hybrid_Framework_Of_Ecommerce_Application\src\main\java\com\qa\opencart\listeners\TestAllureListeners.java
 D:\Selenium_EndToEnd_Automation\Selenium_Hybrid_Framework_Of_Ecommerce_Application\src\main\java\com\qa\opencart\pages\AccountsPage.java
 D:\Selenium_EndToEnd_Automation\Selenium_Hybrid_Framework_Of_Ecommerce_Application\src\main\java\com\qa\opencart\pages\LoginPage.java

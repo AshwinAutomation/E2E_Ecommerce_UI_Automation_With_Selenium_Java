@@ -1,10 +1,92 @@
 -------------------------------------------------------------------------------
 Test set: TestSuite
 -------------------------------------------------------------------------------
-Tests run: 51, Failures: 1, Errors: 0, Skipped: 50, Time elapsed: 7.84 s <<< FAILURE! - in TestSuite
-setUp(com.qa.opencart.base.BaseTest)  Time elapsed: 4.346 s  <<< FAILURE!
-org.testng.TestNGException: 
+Tests run: 21, Failures: 10, Errors: 0, Skipped: 0, Time elapsed: 72.37 s <<< FAILURE! - in TestSuite
+loginPageHeaderValidation(com.qa.opencart.tests.LoginPageTest)  Time elapsed: 0.597 s  <<< FAILURE!
+org.openqa.selenium.NoSuchElementException: 
+no such element: Unable to locate element: {"method":"tag name","selector":"h2444"}
+  (Session info: MicrosoftEdge=151.0.4129.78)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.9'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [02ed091c39c32022f16e6262f9f5c165, findElement {using=tag name, value=h2444}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 151.0.4129.78, fedcm:accounts: true, goog:processID: 13400, ms:edgeOptions: {debuggerAddress: localhost:65265}, msedge: {msedgedriverVersion: 151.0.4129.78 (dd5b3842e0c9..., userDataDir: C:\Users\POOJAR~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65265/devtoo..., se:cdpVersion: 151.0.4129.78, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 02ed091c39c32022f16e6262f9f5c165
+	at com.qa.opencart.tests.LoginPageTest.loginPageHeaderValidation(LoginPageTest.java:55)
 
-Parameter 'browser' is required by BeforeTest on method setUp but has not been marked @Optional or defined
+loginPageHeaderValidation(com.qa.opencart.tests.LoginPageTest)  Time elapsed: 0.778 s  <<< FAILURE!
+org.openqa.selenium.NoSuchElementException: 
+no such element: Unable to locate element: {"method":"tag name","selector":"h2444"}
+  (Session info: chrome=151.0.7922.109)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [cd8f9854b827973940ce1b804bbff96e, findElement {using=tag name, value=h2444}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 151.0.7922.109, chrome: {chromedriverVersion: 151.0.7922.138 (41fa8244239..., userDataDir: C:\Users\POOJAR~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60308}, goog:processID: 21132, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60308/devtoo..., se:cdpVersion: 151.0.7922.109, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: cd8f9854b827973940ce1b804bbff96e
+	at com.qa.opencart.tests.LoginPageTest.loginPageHeaderValidation(LoginPageTest.java:55)
 
+loginPageTitleValidation(com.qa.opencart.tests.LoginPageTest)  Time elapsed: 4.768 s  <<< FAILURE!
+java.lang.AssertionError: expected [Account Login] but found [Account Login 11]
+	at com.qa.opencart.tests.LoginPageTest.loginPageTitleValidation(LoginPageTest.java:29)
+
+loginPageTitleValidation(com.qa.opencart.tests.LoginPageTest)  Time elapsed: 4.91 s  <<< FAILURE!
+java.lang.AssertionError: expected [Account Login] but found [Account Login 11]
+	at com.qa.opencart.tests.LoginPageTest.loginPageTitleValidation(LoginPageTest.java:29)
+
+productInformstion(com.qa.opencart.tests.ProductInfoPageTest)  Time elapsed: 3.347 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for visibility of all elements located by By.xpath: (//div[@id='content']//ul[@class='list-unstyled'])[1]/li (tried for 5 second(s) with 500 milliseconds interval)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 151.0.7922.109, chrome: {chromedriverVersion: 151.0.7922.138 (41fa8244239..., userDataDir: C:\Users\POOJAR~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49684}, goog:processID: 21784, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49684/devtoo..., se:cdpVersion: 151.0.7922.109, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d126ae809c6e6eeb49c2c3e1f1c3d806
+	at com.qa.opencart.tests.ProductInfoPageTest.productInformstion(ProductInfoPageTest.java:61)
+
+validateRegisterNewUser(com.qa.opencart.tests.RegisterPageTest)  Time elapsed: 4.059 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for visibility of element located by By.linkText: Logout (tried for 5 second(s) with 500 milliseconds interval)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.9'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 151.0.4129.78, fedcm:accounts: true, goog:processID: 17720, ms:edgeOptions: {debuggerAddress: localhost:57842}, msedge: {msedgedriverVersion: 151.0.4129.78 (dd5b3842e0c9..., userDataDir: C:\Users\POOJAR~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57842/devtoo..., se:cdpVersion: 151.0.4129.78, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: be8a2858ffcff087808ffdb6e35864db
+	at com.qa.opencart.tests.RegisterPageTest.validateRegisterNewUser(RegisterPageTest.java:57)
+
+validateRegisterNewUser(com.qa.opencart.tests.RegisterPageTest)  Time elapsed: 7.357 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for visibility of element located by By.linkText: Logout (tried for 5 second(s) with 500 milliseconds interval)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.9'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 151.0.4129.78, fedcm:accounts: true, goog:processID: 17720, ms:edgeOptions: {debuggerAddress: localhost:57842}, msedge: {msedgedriverVersion: 151.0.4129.78 (dd5b3842e0c9..., userDataDir: C:\Users\POOJAR~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57842/devtoo..., se:cdpVersion: 151.0.4129.78, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: be8a2858ffcff087808ffdb6e35864db
+	at com.qa.opencart.tests.RegisterPageTest.validateRegisterNewUser(RegisterPageTest.java:57)
+
+validateRegisterNewUser(com.qa.opencart.tests.RegisterPageTest)  Time elapsed: 7.117 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for visibility of element located by By.linkText: Logout (tried for 5 second(s) with 500 milliseconds interval)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.9'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 151.0.4129.78, fedcm:accounts: true, goog:processID: 17720, ms:edgeOptions: {debuggerAddress: localhost:57842}, msedge: {msedgedriverVersion: 151.0.4129.78 (dd5b3842e0c9..., userDataDir: C:\Users\POOJAR~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57842/devtoo..., se:cdpVersion: 151.0.4129.78, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: be8a2858ffcff087808ffdb6e35864db
+	at com.qa.opencart.tests.RegisterPageTest.validateRegisterNewUser(RegisterPageTest.java:57)
+
+validateRegisterNewUser(com.qa.opencart.tests.RegisterPageTest)  Time elapsed: 7.006 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for visibility of element located by By.linkText: Logout (tried for 5 second(s) with 500 milliseconds interval)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.9'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 151.0.4129.78, fedcm:accounts: true, goog:processID: 17720, ms:edgeOptions: {debuggerAddress: localhost:57842}, msedge: {msedgedriverVersion: 151.0.4129.78 (dd5b3842e0c9..., userDataDir: C:\Users\POOJAR~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57842/devtoo..., se:cdpVersion: 151.0.4129.78, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: be8a2858ffcff087808ffdb6e35864db
+	at com.qa.opencart.tests.RegisterPageTest.validateRegisterNewUser(RegisterPageTest.java:57)
+
+validateRegisterPageTitle(com.qa.opencart.tests.RegisterPageTest)  Time elapsed: 5.32 s  <<< FAILURE!
+java.lang.AssertionError: expected [Register Account] but found [Account Login 11]
+	at com.qa.opencart.tests.RegisterPageTest.validateRegisterPageTitle(RegisterPageTest.java:22)
 

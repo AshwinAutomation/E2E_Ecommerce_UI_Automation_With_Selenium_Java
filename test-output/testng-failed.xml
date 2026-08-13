@@ -5,15 +5,32 @@
     <listener class-name="com.qa.opencart.listeners.TestAllureListeners"/>
     <listener class-name="com.aventstack.chaintest.plugins.ChainTestListener"/>
   </listeners>
+  <test thread-count="3" parallel="tests" name="Search Results Page Test(failed)">
+    <parameter name="browser" value="edge"/>
+    <classes>
+      <class name="com.qa.opencart.tests.SearchResultsPageTest">
+        <methods>
+          <include name="SearchResultSetup"/>
+          <include name="setUp"/>
+          <include name="searchText"/>
+          <include name="attachScreenshot"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- com.qa.opencart.tests.SearchResultsPageTest -->
+    </classes>
+  </test> <!-- Search Results Page Test(failed) -->
   <test thread-count="3" parallel="tests" name="Login Page Test_chrome(failed)">
     <parameter name="browser" value="chrome"/>
     <classes>
       <class name="com.qa.opencart.tests.LoginPageTest">
         <methods>
+          <include name="loginPagerUrlValidation"/>
+          <include name="loginTest"/>
           <include name="setUp"/>
           <include name="loginPageHeaderValidation"/>
           <include name="loginPageTitleValidation"/>
           <include name="attachScreenshot"/>
+          <include name="loginPageForgotPasswordLinkValidation"/>
           <include name="tearDown"/>
         </methods>
       </class> <!-- com.qa.opencart.tests.LoginPageTest -->
@@ -24,13 +41,49 @@
     <classes>
       <class name="com.qa.opencart.tests.LoginPageTest">
         <methods>
-          <include name="loginPageHeaderValidation"/>
+          <include name="loginPagerUrlValidation"/>
+          <include name="loginTest"/>
           <include name="setUp"/>
+          <include name="loginPageHeaderValidation"/>
           <include name="loginPageTitleValidation"/>
           <include name="attachScreenshot"/>
+          <include name="loginPageForgotPasswordLinkValidation"/>
           <include name="tearDown"/>
         </methods>
       </class> <!-- com.qa.opencart.tests.LoginPageTest -->
     </classes>
   </test> <!-- Login Page Test_Edge(failed) -->
+  <test thread-count="3" parallel="tests" name="Product Info PageTest(failed)">
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="com.qa.opencart.tests.ProductInfoPageTest">
+        <methods>
+          <include name="productInfoSetup"/>
+          <include name="validateAddToCart"/>
+          <include name="setUp"/>
+          <include name="productHeader"/>
+          <include name="attachScreenshot"/>
+          <include name="productInformstion"/>
+          <include name="productInfoPageImages"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- com.qa.opencart.tests.ProductInfoPageTest -->
+    </classes>
+  </test> <!-- Product Info PageTest(failed) -->
+  <test thread-count="3" parallel="tests" name="Register Page Test(failed)">
+    <parameter name="browser" value="edge"/>
+    <classes>
+      <class name="com.qa.opencart.tests.RegisterPageTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="validateRegisterPageHeader"/>
+          <include name="attachScreenshot"/>
+          <include name="validateRegisterNewUser"/>
+          <include name="registerPageSetup"/>
+          <include name="validateRegisterPageTitle"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- com.qa.opencart.tests.RegisterPageTest -->
+    </classes>
+  </test> <!-- Register Page Test(failed) -->
 </suite> <!-- Failed suite [OpenCart App Test Regression Suite] -->

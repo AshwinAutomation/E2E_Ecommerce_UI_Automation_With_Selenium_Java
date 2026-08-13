@@ -33,6 +33,7 @@ public class LoginPage {
 	private final By forgottenPasswordLink = By.partialLinkText("Forgotten Password");
 	private final By header = By.tagName("h2444");
 	private final By registerLink = By.linkText("Register");
+	
 
 	@Step("waiting for page Title with expected Value")
 	// page methods
@@ -48,7 +49,6 @@ public class LoginPage {
 		ChainTestListener.log("Login Page pageURL :" + pageURL);
 		return pageURL;
 	}
-
 
 	@Step("waiting for page forgot password link")
 	public boolean isForgotPasswordLinkExist() {

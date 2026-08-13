@@ -19,6 +19,7 @@
 		<maven.compiler.target>17</maven.compiler.target>
 		<allure-testng>2.35.3</allure-testng>
 		<aspectj.version>1.9.25.1</aspectj.version>
+		 <suiteXmlFiles>testng.xml</suiteXmlFiles>
 	</properties>
 
 
@@ -122,6 +123,11 @@
 				<artifactId>maven-surefire-plugin</artifactId>
 				<version>2.20</version>
 				<configuration>
+				    <suiteXmlFiles>
+                  <!-- <suiteXmlFile>${suiteXmlFiles}</suiteXmlFile>--> 
+                  <suiteXmlFile>src/test/resources/Testrunner/testng.xml</suiteXmlFile>
+                       
+                    </suiteXmlFiles>
 					<argLine>
 						-javaagent:"${settings.localRepository}/org/aspectj/aspectjweaver/${aspectj.version}/aspectjweaver-${aspectj.version}.jar"
 					</argLine>

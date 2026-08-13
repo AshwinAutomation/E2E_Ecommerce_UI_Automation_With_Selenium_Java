@@ -1,45 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" name="TestSuite" time="7.84" tests="51" errors="0" skipped="50" failures="1">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" name="TestSuite" time="72.37" tests="21" errors="0" skipped="0" failures="10">
   <properties>
+    <property name="surefire.suiteXmlFiles" value="src/test/resources/Testrunner/testng.xml"/>
     <property name="java.specification.version" value="17"/>
     <property name="sun.cpu.isalist" value="amd64"/>
     <property name="sun.jnu.encoding" value="Cp1252"/>
-    <property name="java.class.path" value="D:\Software\Eclipse\eclipse\plugins\org.eclipse.m2e.maven.runtime_3.9.1100.20250811-2018\jars\plexus-classworlds-2.9.0.jar"/>
+    <property name="java.class.path" value="C:\Program Files\apache-maven-3.9.16\boot\plexus-classworlds-2.11.0.jar"/>
     <property name="java.vm.vendor" value="Oracle Corporation"/>
     <property name="sun.arch.data.model" value="64"/>
     <property name="user.variant" value=""/>
     <property name="java.vendor.url" value="https://java.oracle.com/"/>
     <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="maven.conf" value="C:\Program Files\apache-maven-3.9.16/conf"/>
     <property name="java.vm.specification.version" value="17"/>
     <property name="os.name" value="Windows 11"/>
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="IN"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-17\bin"/>
-    <property name="sun.java.command" value="org.codehaus.plexus.classworlds.launcher.Launcher -B -Dstyle.color=always test"/>
+    <property name="sun.java.command" value="org.codehaus.plexus.classworlds.launcher.Launcher clean install -Dsurefire.suiteXmlFiles=src/test/resources/Testrunner/testng.xml -Denv=qa"/>
+    <property name="guice_custom_class_loading" value="CHILD"/>
     <property name="jdk.debug" value="release"/>
-    <property name="maven.home" value="D:\Selenium_EndToEnd_Automation\Selenium_Hybrid_Framework_Of_Ecommerce_Application\EMBEDDED"/>
+    <property name="maven.home" value="C:\Program Files\apache-maven-3.9.16"/>
     <property name="sun.cpu.endian" value="little"/>
     <property name="user.home" value="C:\Users\Poojarani Das"/>
     <property name="user.language" value="en"/>
+    <property name="sun.stderr.encoding" value="cp437"/>
     <property name="java.specification.vendor" value="Oracle Corporation"/>
-    <property name="jansi.mode" value="force"/>
     <property name="java.version.date" value="2023-10-17"/>
     <property name="java.home" value="C:\Program Files\Java\jdk-17"/>
     <property name="file.separator" value="\"/>
-    <property name="style.color" value="always"/>
     <property name="java.vm.compressedOopsMode" value="Zero based"/>
     <property name="line.separator" value="&#10;"/>
+    <property name="sun.stdout.encoding" value="cp437"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="17.0.9+11-LTS-201"/>
     <property name="user.name" value="Poojarani Das"/>
-    <property name="stdout.encoding" value="UTF-8"/>
     <property name="path.separator" value=";"/>
     <property name="os.version" value="10.0"/>
     <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
-    <property name="file.encoding" value="UTF-8"/>
+    <property name="file.encoding" value="Cp1252"/>
     <property name="guice.disable.misplaced.annotation.check" value="true"/>
     <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
     <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
@@ -49,270 +51,181 @@
     <property name="os.arch" value="amd64"/>
     <property name="maven.multiModuleProjectDirectory" value="D:\Selenium_EndToEnd_Automation\Selenium_Hybrid_Framework_Of_Ecommerce_Application"/>
     <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="env" value="qa"/>
     <property name="sun.os.patch.level" value=""/>
-    <property name="m2e.build.project.data.socket.port" value="60231"/>
     <property name="native.encoding" value="Cp1252"/>
-    <property name="java.library.path" value="C:\Program Files\Java\jdk-17\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;D:/Software/Eclipse/eclipse//plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.8.v20250724-1412/jre/bin/server;D:/Software/Eclipse/eclipse//plugins/org.eclipse.justj.openjdk.hotspot.jre.full.win32.x86_64_21.0.8.v20250724-1412/jre/bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Java\jdk-17\bin;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\Poojarani Das\AppData\Local\Microsoft\WindowsApps;C:\Users\Poojarani Das\AppData\Roaming\npm;C:\Users\Poojarani Das\AppData\Local\Programs\Microsoft VS Code\bin;D:\Software\Eclipse\eclipse;;."/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-17\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Java\jdk-17\bin;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\apache-maven-3.9.16\bin;C:\Users\Poojarani Das\scoop\shims;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\Poojarani Das\AppData\Local\Microsoft\WindowsApps;C:\Users\Poojarani Das\AppData\Roaming\npm;C:\Users\Poojarani Das\AppData\Local\Programs\Microsoft VS Code\bin;."/>
     <property name="java.vm.info" value="mixed mode, sharing"/>
-    <property name="stderr.encoding" value="UTF-8"/>
     <property name="java.vendor" value="Oracle Corporation"/>
     <property name="java.vm.version" value="17.0.9+11-LTS-201"/>
-    <property name="classworlds.conf" value="D:\Selenium_EndToEnd_Automation\.metadata\.plugins\org.eclipse.m2e.launching\launches\m2conf6678540089465761109.tmp"/>
+    <property name="classworlds.conf" value="C:\Program Files\apache-maven-3.9.16\bin\m2.conf"/>
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="library.jansi.path" value="C:\Program Files\apache-maven-3.9.16\lib\jansi-native"/>
     <property name="java.class.version" value="61.0"/>
   </properties>
-  <testcase name="setUp" classname="com.qa.opencart.base.BaseTest" time="4.346">
-    <failure message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;" type="org.testng.TestNGException">org.testng.TestNGException: 
-
-Parameter 'browser' is required by BeforeTest on method setUp but has not been marked @Optional or defined
-
+  <testcase name="loginPageForgotPasswordLinkValidation" classname="com.qa.opencart.tests.LoginPageTest" time="2.874"/>
+  <testcase name="loginPageForgotPasswordLinkValidation" classname="com.qa.opencart.tests.LoginPageTest" time="0.212"/>
+  <testcase name="loginPageHeaderValidation" classname="com.qa.opencart.tests.LoginPageTest" time="0.597">
+    <failure message="no such element: Unable to locate element: {&quot;method&quot;:&quot;tag name&quot;,&quot;selector&quot;:&quot;h2444&quot;}&#10;  (Session info: MicrosoftEdge=151.0.4129.78)&#10;For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception&#10;Build info: version: &apos;4.39.0&apos;, revision: &apos;126f156aee&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.9&apos;&#10;Driver info: org.openqa.selenium.edge.EdgeDriver&#10;Command: [02ed091c39c32022f16e6262f9f5c165, findElement {using=tag name, value=h2444}]&#10;Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 151.0.4129.78, fedcm:accounts: true, goog:processID: 13400, ms:edgeOptions: {debuggerAddress: localhost:65265}, msedge: {msedgedriverVersion: 151.0.4129.78 (dd5b3842e0c9..., userDataDir: C:\Users\POOJAR~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65265/devtoo..., se:cdpVersion: 151.0.4129.78, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: 02ed091c39c32022f16e6262f9f5c165" type="org.openqa.selenium.NoSuchElementException">org.openqa.selenium.NoSuchElementException: 
+no such element: Unable to locate element: {"method":"tag name","selector":"h2444"}
+  (Session info: MicrosoftEdge=151.0.4129.78)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.9'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [02ed091c39c32022f16e6262f9f5c165, findElement {using=tag name, value=h2444}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 151.0.4129.78, fedcm:accounts: true, goog:processID: 13400, ms:edgeOptions: {debuggerAddress: localhost:65265}, msedge: {msedgedriverVersion: 151.0.4129.78 (dd5b3842e0c9..., userDataDir: C:\Users\POOJAR~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:65265/devtoo..., se:cdpVersion: 151.0.4129.78, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 02ed091c39c32022f16e6262f9f5c165
+	at com.qa.opencart.tests.LoginPageTest.loginPageHeaderValidation(LoginPageTest.java:55)
 </failure>
-    <system-out><![CDATA[Execution Started: Surefire test
+    <system-out><![CDATA[Test Started: loginPageHeaderValidation
+Test Failed: loginPageHeaderValidation
+Screenshot captured for test cases: loginPageHeaderValidation
 ]]></system-out>
-    <system-err><![CDATA[SLF4J(W): No SLF4J providers were found.
-SLF4J(W): Defaulting to no-operation (NOP) logger implementation
-SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
-log4j:WARN No appenders could be found for logger (freemarker.cache).
-log4j:WARN Please initialize the log4j system properly.
+  </testcase>
+  <testcase name="loginPageHeaderValidation" classname="com.qa.opencart.tests.LoginPageTest" time="0.778">
+    <failure message="no such element: Unable to locate element: {&quot;method&quot;:&quot;tag name&quot;,&quot;selector&quot;:&quot;h2444&quot;}&#10;  (Session info: chrome=151.0.7922.109)&#10;For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception&#10;Build info: version: &apos;4.39.0&apos;, revision: &apos;126f156aee&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.9&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Command: [cd8f9854b827973940ce1b804bbff96e, findElement {using=tag name, value=h2444}]&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 151.0.7922.109, chrome: {chromedriverVersion: 151.0.7922.138 (41fa8244239..., userDataDir: C:\Users\POOJAR~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60308}, goog:processID: 21132, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60308/devtoo..., se:cdpVersion: 151.0.7922.109, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: cd8f9854b827973940ce1b804bbff96e" type="org.openqa.selenium.NoSuchElementException">org.openqa.selenium.NoSuchElementException: 
+no such element: Unable to locate element: {"method":"tag name","selector":"h2444"}
+  (Session info: chrome=151.0.7922.109)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [cd8f9854b827973940ce1b804bbff96e, findElement {using=tag name, value=h2444}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 151.0.7922.109, chrome: {chromedriverVersion: 151.0.7922.138 (41fa8244239..., userDataDir: C:\Users\POOJAR~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60308}, goog:processID: 21132, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60308/devtoo..., se:cdpVersion: 151.0.7922.109, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: cd8f9854b827973940ce1b804bbff96e
+	at com.qa.opencart.tests.LoginPageTest.loginPageHeaderValidation(LoginPageTest.java:55)
+</failure>
+  </testcase>
+  <testcase name="searchText" classname="com.qa.opencart.tests.SearchResultsPageTest" time="1.564"/>
+  <testcase name="loginPageTitleValidation" classname="com.qa.opencart.tests.LoginPageTest" time="4.768">
+    <failure message="expected [Account Login] but found [Account Login 11]" type="java.lang.AssertionError">java.lang.AssertionError: expected [Account Login] but found [Account Login 11]
+	at com.qa.opencart.tests.LoginPageTest.loginPageTitleValidation(LoginPageTest.java:29)
+</failure>
+    <system-out><![CDATA[Execution Finished: Search Results Page Test
+Execution Started: Product Info PageTest
+browserName :chrome
+chrome
+expected title value : Account Login 11is not present
+actualTitle :Account Login 11
+Test Failed: loginPageTitleValidation
+Screenshot captured for test cases: loginPageTitleValidation
+expected title value : Account Login 11is not present
+actualTitle :Account Login 11
+Test Failed: loginPageTitleValidation
+Screenshot captured for test cases: loginPageTitleValidation
+]]></system-out>
+    <system-err><![CDATA[Aug 13, 2026 3:03:00 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 151
+Aug 13, 2026 3:03:00 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 151.0.7922.109. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
 ]]></system-err>
   </testcase>
-  <testcase name="aacountsPageSetup" classname="com.qa.opencart.tests.AccountsPageTest" time="0">
-    <skipped/>
+  <testcase name="loginPageTitleValidation" classname="com.qa.opencart.tests.LoginPageTest" time="4.91">
+    <failure message="expected [Account Login] but found [Account Login 11]" type="java.lang.AssertionError">java.lang.AssertionError: expected [Account Login] but found [Account Login 11]
+	at com.qa.opencart.tests.LoginPageTest.loginPageTitleValidation(LoginPageTest.java:29)
+</failure>
   </testcase>
-  <testcase name="AccountsPageTitleValidation" classname="com.qa.opencart.tests.AccountsPageTest" time="0">
-    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
-    <system-out><![CDATA[Test Started: AccountsPageTitleValidation
-]]></system-out>
-  </testcase>
-  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.AccountsPageTest" time="0">
-    <skipped/>
-    <system-out><![CDATA[Test Skipped: AccountsPageTitleValidation
-]]></system-out>
-  </testcase>
-  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.AccountsPageTest" time="0">
-    <skipped/>
-    <system-out><![CDATA[Test Skipped: AccountsPagerUrlValidation
-]]></system-out>
-  </testcase>
-  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.AccountsPageTest" time="0">
-    <skipped/>
-    <system-out><![CDATA[Test Skipped: accountsPagelogoutLinkValidation
-]]></system-out>
-  </testcase>
-  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.AccountsPageTest" time="0">
-    <skipped/>
-    <system-out><![CDATA[Test Skipped: validateAccountsPageHeaders
-]]></system-out>
-  </testcase>
-  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.AccountsPageTest" time="0">
-    <skipped/>
-    <system-out><![CDATA[Test Skipped: validateSerachField
-]]></system-out>
-  </testcase>
-  <testcase name="AccountsPagerUrlValidation" classname="com.qa.opencart.tests.AccountsPageTest" time="0">
-    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
-    <system-out><![CDATA[Test Started: AccountsPagerUrlValidation
-]]></system-out>
-  </testcase>
-  <testcase name="accountsPagelogoutLinkValidation" classname="com.qa.opencart.tests.AccountsPageTest" time="0">
-    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
-    <system-out><![CDATA[Test Started: accountsPagelogoutLinkValidation
-]]></system-out>
-  </testcase>
-  <testcase name="validateAccountsPageHeaders" classname="com.qa.opencart.tests.AccountsPageTest" time="0">
-    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
-    <system-out><![CDATA[Test Started: validateAccountsPageHeaders
-]]></system-out>
-  </testcase>
-  <testcase name="validateSerachField" classname="com.qa.opencart.tests.AccountsPageTest" time="0">
-    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
-    <system-out><![CDATA[Test Started: validateSerachField
-]]></system-out>
-  </testcase>
-  <testcase name="loginPageForgotPasswordLinkValidation" classname="com.qa.opencart.tests.LoginPageTest" time="0">
-    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
-    <system-out><![CDATA[Test Started: loginPageForgotPasswordLinkValidation
-]]></system-out>
-  </testcase>
-  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.LoginPageTest" time="0">
-    <skipped/>
-    <system-out><![CDATA[Test Skipped: loginPageForgotPasswordLinkValidation
-]]></system-out>
-  </testcase>
-  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.LoginPageTest" time="0">
-    <skipped/>
-    <system-out><![CDATA[Test Skipped: loginPageHeaderValidation
-]]></system-out>
-  </testcase>
-  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.LoginPageTest" time="0">
-    <skipped/>
-    <system-out><![CDATA[Test Skipped: loginPageTitleValidation
-]]></system-out>
-  </testcase>
-  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.LoginPageTest" time="0">
-    <skipped/>
-    <system-out><![CDATA[Test Skipped: loginPagerUrlValidation
-]]></system-out>
-  </testcase>
-  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.LoginPageTest" time="0">
-    <skipped/>
-    <system-out><![CDATA[Test Skipped: loginTest
-]]></system-out>
-  </testcase>
-  <testcase name="loginPageHeaderValidation" classname="com.qa.opencart.tests.LoginPageTest" time="0">
-    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
-    <system-out><![CDATA[Test Started: loginPageHeaderValidation
-]]></system-out>
-  </testcase>
-  <testcase name="loginPageTitleValidation" classname="com.qa.opencart.tests.LoginPageTest" time="0">
-    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
-    <system-out><![CDATA[Test Started: loginPageTitleValidation
-]]></system-out>
-  </testcase>
-  <testcase name="loginPagerUrlValidation" classname="com.qa.opencart.tests.LoginPageTest" time="0">
-    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
-    <system-out><![CDATA[Test Started: loginPagerUrlValidation
-]]></system-out>
-  </testcase>
-  <testcase name="loginTest" classname="com.qa.opencart.tests.LoginPageTest" time="0">
-    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
-    <system-out><![CDATA[Test Started: loginTest
-]]></system-out>
-  </testcase>
-  <testcase name="productInfoSetup" classname="com.qa.opencart.tests.ProductInfoPageTest" time="0">
-    <skipped/>
-  </testcase>
-  <testcase name="productHeader" classname="com.qa.opencart.tests.ProductInfoPageTest" time="0">
-    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
-    <system-out><![CDATA[Test Started: productHeader
-]]></system-out>
-  </testcase>
-  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.ProductInfoPageTest" time="0">
-    <skipped/>
-    <system-out><![CDATA[Test Skipped: productHeader
-]]></system-out>
-  </testcase>
-  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.ProductInfoPageTest" time="0">
-    <skipped/>
-    <system-out><![CDATA[Test Skipped: productInfoPageImages
-]]></system-out>
-  </testcase>
-  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.ProductInfoPageTest" time="0">
-    <skipped/>
-    <system-out><![CDATA[Test Skipped: productInformstion
-]]></system-out>
-  </testcase>
-  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.ProductInfoPageTest" time="0">
-    <skipped/>
-    <system-out><![CDATA[Test Skipped: validateAddToCart
-]]></system-out>
-  </testcase>
-  <testcase name="productInfoPageImages" classname="com.qa.opencart.tests.ProductInfoPageTest" time="0">
-    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
-    <system-out><![CDATA[Test Started: productInfoPageImages
-]]></system-out>
-  </testcase>
-  <testcase name="productInformstion" classname="com.qa.opencart.tests.ProductInfoPageTest" time="0">
-    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
+  <testcase name="loginPagerUrlValidation" classname="com.qa.opencart.tests.LoginPageTest" time="0.044"/>
+  <testcase name="loginPagerUrlValidation" classname="com.qa.opencart.tests.LoginPageTest" time="0.02"/>
+  <testcase name="loginTest" classname="com.qa.opencart.tests.LoginPageTest" time="0.455"/>
+  <testcase name="loginTest" classname="com.qa.opencart.tests.LoginPageTest" time="0.459"/>
+  <testcase name="productHeader" classname="com.qa.opencart.tests.ProductInfoPageTest" time="1.736"/>
+  <testcase name="productInfoPageImages" classname="com.qa.opencart.tests.ProductInfoPageTest" time="1.247"/>
+  <testcase name="productInformstion" classname="com.qa.opencart.tests.ProductInfoPageTest" time="3.347">
+    <failure message="Expected condition failed: waiting for visibility of all elements located by By.xpath: (//div[@id=&apos;content&apos;]//ul[@class=&apos;list-unstyled&apos;])[1]/li (tried for 5 second(s) with 500 milliseconds interval)&#10;Build info: version: &apos;4.39.0&apos;, revision: &apos;126f156aee&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.9&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 151.0.7922.109, chrome: {chromedriverVersion: 151.0.7922.138 (41fa8244239..., userDataDir: C:\Users\POOJAR~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49684}, goog:processID: 21784, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49684/devtoo..., se:cdpVersion: 151.0.7922.109, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: d126ae809c6e6eeb49c2c3e1f1c3d806" type="org.openqa.selenium.TimeoutException">org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for visibility of all elements located by By.xpath: (//div[@id='content']//ul[@class='list-unstyled'])[1]/li (tried for 5 second(s) with 500 milliseconds interval)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 151.0.7922.109, chrome: {chromedriverVersion: 151.0.7922.138 (41fa8244239..., userDataDir: C:\Users\POOJAR~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:49684}, goog:processID: 21784, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:49684/devtoo..., se:cdpVersion: 151.0.7922.109, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d126ae809c6e6eeb49c2c3e1f1c3d806
+	at com.qa.opencart.tests.ProductInfoPageTest.productInformstion(ProductInfoPageTest.java:61)
+</failure>
     <system-out><![CDATA[Test Started: productInformstion
-]]></system-out>
-  </testcase>
-  <testcase name="validateAddToCart" classname="com.qa.opencart.tests.ProductInfoPageTest" time="0">
-    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
-    <system-out><![CDATA[Test Started: validateAddToCart
-]]></system-out>
-  </testcase>
-  <testcase name="registerPageSetup" classname="com.qa.opencart.tests.RegisterPageTest" time="0">
-    <skipped/>
-  </testcase>
-  <testcase name="validateRegisterNewUser" classname="com.qa.opencart.tests.RegisterPageTest" time="0">
-    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
-    <system-out><![CDATA[2026-07-04T17:58:38.702158400Z main ERROR Log4j API could not find a logging provider.
+edge
+2026-08-13T09:33:09.086548300Z TestNG-tests-1 ERROR Log4j API could not find a logging provider.
 Test Started: validateRegisterNewUser
+Test Failed: productInformstion
+Screenshot captured for test cases: productInformstion
+]]></system-out>
+    <system-err><![CDATA[Aug 13, 2026 3:03:07 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 151
+Aug 13, 2026 3:03:07 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 151.0.4129.78. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.39.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="validateAddToCart" classname="com.qa.opencart.tests.ProductInfoPageTest" time="2.493"/>
+  <testcase name="validateRegisterNewUser" classname="com.qa.opencart.tests.RegisterPageTest" time="4.059">
+    <failure message="Expected condition failed: waiting for visibility of element located by By.linkText: Logout (tried for 5 second(s) with 500 milliseconds interval)&#10;Build info: version: &apos;4.39.0&apos;, revision: &apos;126f156aee&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.9&apos;&#10;Driver info: org.openqa.selenium.edge.EdgeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 151.0.4129.78, fedcm:accounts: true, goog:processID: 17720, ms:edgeOptions: {debuggerAddress: localhost:57842}, msedge: {msedgedriverVersion: 151.0.4129.78 (dd5b3842e0c9..., userDataDir: C:\Users\POOJAR~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57842/devtoo..., se:cdpVersion: 151.0.4129.78, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: be8a2858ffcff087808ffdb6e35864db" type="org.openqa.selenium.TimeoutException">org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for visibility of element located by By.linkText: Logout (tried for 5 second(s) with 500 milliseconds interval)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.9'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 151.0.4129.78, fedcm:accounts: true, goog:processID: 17720, ms:edgeOptions: {debuggerAddress: localhost:57842}, msedge: {msedgedriverVersion: 151.0.4129.78 (dd5b3842e0c9..., userDataDir: C:\Users\POOJAR~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57842/devtoo..., se:cdpVersion: 151.0.4129.78, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: be8a2858ffcff087808ffdb6e35864db
+	at com.qa.opencart.tests.RegisterPageTest.validateRegisterNewUser(RegisterPageTest.java:57)
+</failure>
+    <system-out><![CDATA[Execution Finished: Product Info PageTest
+Test Failed: validateRegisterNewUser
+Screenshot captured for test cases: validateRegisterNewUser
 ]]></system-out>
   </testcase>
-  <testcase name="validateRegisterNewUser" classname="com.qa.opencart.tests.RegisterPageTest" time="0">
-    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
+  <testcase name="validateRegisterNewUser" classname="com.qa.opencart.tests.RegisterPageTest" time="7.357">
+    <failure message="Expected condition failed: waiting for visibility of element located by By.linkText: Logout (tried for 5 second(s) with 500 milliseconds interval)&#10;Build info: version: &apos;4.39.0&apos;, revision: &apos;126f156aee&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.9&apos;&#10;Driver info: org.openqa.selenium.edge.EdgeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 151.0.4129.78, fedcm:accounts: true, goog:processID: 17720, ms:edgeOptions: {debuggerAddress: localhost:57842}, msedge: {msedgedriverVersion: 151.0.4129.78 (dd5b3842e0c9..., userDataDir: C:\Users\POOJAR~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57842/devtoo..., se:cdpVersion: 151.0.4129.78, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: be8a2858ffcff087808ffdb6e35864db" type="org.openqa.selenium.TimeoutException">org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for visibility of element located by By.linkText: Logout (tried for 5 second(s) with 500 milliseconds interval)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.9'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 151.0.4129.78, fedcm:accounts: true, goog:processID: 17720, ms:edgeOptions: {debuggerAddress: localhost:57842}, msedge: {msedgedriverVersion: 151.0.4129.78 (dd5b3842e0c9..., userDataDir: C:\Users\POOJAR~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57842/devtoo..., se:cdpVersion: 151.0.4129.78, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: be8a2858ffcff087808ffdb6e35864db
+	at com.qa.opencart.tests.RegisterPageTest.validateRegisterNewUser(RegisterPageTest.java:57)
+</failure>
     <system-out><![CDATA[Test Started: validateRegisterNewUser
+Test Failed: validateRegisterNewUser
+Screenshot captured for test cases: validateRegisterNewUser
 ]]></system-out>
   </testcase>
-  <testcase name="validateRegisterNewUser" classname="com.qa.opencart.tests.RegisterPageTest" time="0">
-    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
+  <testcase name="validateRegisterNewUser" classname="com.qa.opencart.tests.RegisterPageTest" time="7.117">
+    <failure message="Expected condition failed: waiting for visibility of element located by By.linkText: Logout (tried for 5 second(s) with 500 milliseconds interval)&#10;Build info: version: &apos;4.39.0&apos;, revision: &apos;126f156aee&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.9&apos;&#10;Driver info: org.openqa.selenium.edge.EdgeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 151.0.4129.78, fedcm:accounts: true, goog:processID: 17720, ms:edgeOptions: {debuggerAddress: localhost:57842}, msedge: {msedgedriverVersion: 151.0.4129.78 (dd5b3842e0c9..., userDataDir: C:\Users\POOJAR~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57842/devtoo..., se:cdpVersion: 151.0.4129.78, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: be8a2858ffcff087808ffdb6e35864db" type="org.openqa.selenium.TimeoutException">org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for visibility of element located by By.linkText: Logout (tried for 5 second(s) with 500 milliseconds interval)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.9'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 151.0.4129.78, fedcm:accounts: true, goog:processID: 17720, ms:edgeOptions: {debuggerAddress: localhost:57842}, msedge: {msedgedriverVersion: 151.0.4129.78 (dd5b3842e0c9..., userDataDir: C:\Users\POOJAR~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57842/devtoo..., se:cdpVersion: 151.0.4129.78, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: be8a2858ffcff087808ffdb6e35864db
+	at com.qa.opencart.tests.RegisterPageTest.validateRegisterNewUser(RegisterPageTest.java:57)
+</failure>
     <system-out><![CDATA[Test Started: validateRegisterNewUser
+Test Failed: validateRegisterNewUser
+Screenshot captured for test cases: validateRegisterNewUser
 ]]></system-out>
   </testcase>
-  <testcase name="validateRegisterNewUser" classname="com.qa.opencart.tests.RegisterPageTest" time="0">
-    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
+  <testcase name="validateRegisterNewUser" classname="com.qa.opencart.tests.RegisterPageTest" time="7.006">
+    <failure message="Expected condition failed: waiting for visibility of element located by By.linkText: Logout (tried for 5 second(s) with 500 milliseconds interval)&#10;Build info: version: &apos;4.39.0&apos;, revision: &apos;126f156aee&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;17.0.9&apos;&#10;Driver info: org.openqa.selenium.edge.EdgeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 151.0.4129.78, fedcm:accounts: true, goog:processID: 17720, ms:edgeOptions: {debuggerAddress: localhost:57842}, msedge: {msedgedriverVersion: 151.0.4129.78 (dd5b3842e0c9..., userDataDir: C:\Users\POOJAR~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57842/devtoo..., se:cdpVersion: 151.0.4129.78, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: be8a2858ffcff087808ffdb6e35864db" type="org.openqa.selenium.TimeoutException">org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for visibility of element located by By.linkText: Logout (tried for 5 second(s) with 500 milliseconds interval)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.9'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 151.0.4129.78, fedcm:accounts: true, goog:processID: 17720, ms:edgeOptions: {debuggerAddress: localhost:57842}, msedge: {msedgedriverVersion: 151.0.4129.78 (dd5b3842e0c9..., userDataDir: C:\Users\POOJAR~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57842/devtoo..., se:cdpVersion: 151.0.4129.78, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: be8a2858ffcff087808ffdb6e35864db
+	at com.qa.opencart.tests.RegisterPageTest.validateRegisterNewUser(RegisterPageTest.java:57)
+</failure>
     <system-out><![CDATA[Test Started: validateRegisterNewUser
+Test Failed: validateRegisterNewUser
+Screenshot captured for test cases: validateRegisterNewUser
 ]]></system-out>
   </testcase>
-  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.RegisterPageTest" time="0">
-    <skipped/>
-    <system-out><![CDATA[Test Skipped: validateRegisterNewUser
-]]></system-out>
-  </testcase>
-  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.RegisterPageTest" time="0">
-    <skipped/>
-    <system-out><![CDATA[Test Skipped: validateRegisterNewUser
-]]></system-out>
-  </testcase>
-  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.RegisterPageTest" time="0">
-    <skipped/>
-    <system-out><![CDATA[Test Skipped: validateRegisterNewUser
-]]></system-out>
-  </testcase>
-  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.RegisterPageTest" time="0">
-    <skipped/>
-    <system-out><![CDATA[Test Skipped: validateRegisterNewUser
-]]></system-out>
-  </testcase>
-  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.RegisterPageTest" time="0">
-    <skipped/>
-    <system-out><![CDATA[Test Skipped: validateRegisterPageHeader
-]]></system-out>
-  </testcase>
-  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.RegisterPageTest" time="0">
-    <skipped/>
-    <system-out><![CDATA[Test Skipped: validateRegisterPageTitle
-]]></system-out>
-  </testcase>
-  <testcase name="validateRegisterPageHeader" classname="com.qa.opencart.tests.RegisterPageTest" time="0">
-    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
-    <system-out><![CDATA[Test Started: validateRegisterPageHeader
-]]></system-out>
-  </testcase>
-  <testcase name="validateRegisterPageTitle" classname="com.qa.opencart.tests.RegisterPageTest" time="0">
-    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
+  <testcase name="validateRegisterPageHeader" classname="com.qa.opencart.tests.RegisterPageTest" time="0.025"/>
+  <testcase name="validateRegisterPageTitle" classname="com.qa.opencart.tests.RegisterPageTest" time="5.32">
+    <failure message="expected [Register Account] but found [Account Login 11]" type="java.lang.AssertionError">java.lang.AssertionError: expected [Register Account] but found [Account Login 11]
+	at com.qa.opencart.tests.RegisterPageTest.validateRegisterPageTitle(RegisterPageTest.java:22)
+</failure>
     <system-out><![CDATA[Test Started: validateRegisterPageTitle
+Title of login page :Account Login 11
+expected title value : Account Login 11is not present
+Test Failed: validateRegisterPageTitle
+Screenshot captured for test cases: validateRegisterPageTitle
 ]]></system-out>
-  </testcase>
-  <testcase name="SearchResultSetup" classname="com.qa.opencart.tests.SearchResultsPageTest" time="0">
-    <skipped/>
-  </testcase>
-  <testcase name="searchText" classname="com.qa.opencart.tests.SearchResultsPageTest" time="0">
-    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
-    <system-out><![CDATA[Test Started: searchText
-]]></system-out>
-  </testcase>
-  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.SearchResultsPageTest" time="0">
-    <skipped/>
-    <system-out><![CDATA[Test Skipped: searchText
-]]></system-out>
-  </testcase>
-  <testcase name="ShoppingCartCheckOutSetup" classname="com.qa.opencart.tests.ShoppingCartPageTest" time="0">
-    <skipped/>
-  </testcase>
-  <testcase name="shoppingCartPageHeader" classname="com.qa.opencart.tests.ShoppingCartPageTest" time="0">
-    <skipped message="&#10;Parameter &apos;browser&apos; is required by BeforeTest on method setUp but has not been marked @Optional or defined&#10;"/>
-    <system-out><![CDATA[Test Started: shoppingCartPageHeader
-]]></system-out>
-  </testcase>
-  <testcase name="attachScreenshot" classname="com.qa.opencart.tests.ShoppingCartPageTest" time="0">
-    <skipped/>
-    <system-out><![CDATA[Test Skipped: shoppingCartPageHeader
-]]></system-out>
-  </testcase>
-  <testcase name="tearDown" classname="com.qa.opencart.base.BaseTest" time="0">
-    <skipped/>
   </testcase>
 </testsuite>

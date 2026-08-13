@@ -3,10 +3,11 @@
 <suite name="OpenCart App Test Regression Suite" verbose="1" thread-count="3"
 	parallel="tests">
 
-   <listeners>
-    <listener class-name="com.qa.opencart.listeners.TestAllureListeners"></listener>
-    <listener class-name="com.aventstack.chaintest.plugins.ChainTestListener"></listener>
-    </listeners>
+	<listeners>
+		<listener class-name="com.qa.opencart.listeners.TestAllureListeners"></listener>
+		<listener
+			class-name="com.aventstack.chaintest.plugins.ChainTestListener"></listener>
+	</listeners>
 	<test name="Login Page Test_chrome">
 		<parameter name="browser" value="chrome" />
 		<classes>
@@ -14,12 +15,6 @@
 		</classes>
 	</test>
 
-<!--	<test name="Login Page Test_Firefox">
-		<parameter name="browser" value="firefox" />
-		<classes>
-			<class name="com.qa.opencart.tests.LoginPageTest" />
-		</classes>
-	</test>-->
 
 	<test name="Login Page Test_Edge">
 		<parameter name="browser" value="Edge" />
@@ -28,12 +23,6 @@
 		</classes>
 	</test>
 
-	<!--<test name="Accounts Page Test">
-		<parameter name="browser" value="firefox" />
-		<classes>
-			<class name="com.qa.opencart.tests.AccountsPageTest"></class>
-		</classes>
-	</test>
 
 	<test name="Search Results Page Test">
 		<parameter name="browser" value="edge" />
@@ -50,12 +39,6 @@
 		</classes>
 	</test>
 
-	<test name="ShoppingCart Page Test">
-		<parameter name="browser" value="firefox" />
-		<classes>
-			<class name="com.qa.opencart.tests.ShoppingCartPageTest"></class>
-		</classes>
-	</test>
 
 	<test name="Register Page Test">
 		<parameter name="browser" value="edge" />
@@ -63,7 +46,5 @@
 			<class name="com.qa.opencart.tests.RegisterPageTest"></class>
 		</classes>
 	</test>
--->
-</suite> <!--
-Suite -->
+</suite>
  

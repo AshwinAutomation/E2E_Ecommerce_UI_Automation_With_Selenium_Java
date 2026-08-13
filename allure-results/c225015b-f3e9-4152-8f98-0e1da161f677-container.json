@@ -1,0 +1,1 @@
+{"uuid":"c225015b-f3e9-4152-8f98-0e1da161f677","name":"validateAddToCart","children":["4e505c4d-b7ae-4417-b0a2-9ba1d61fd083"],"befores":[{"name":"getProducts","status":"passed","stage":"finished","steps":[],"attachments":[],"parameters":[],"start":1786342971959,"stop":1786342971959}],"afters":[],"start":1786342971959,"stop":1786342972014}
