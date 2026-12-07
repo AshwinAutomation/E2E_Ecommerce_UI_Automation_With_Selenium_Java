@@ -3,4 +3,6 @@
 
 
 
-mvn clean install -Dsurefire.suiteXmlFiles=src/test/resources/testrunners/testng_regression.xml -Denv="qa"
+mvn clean install -Dsurefire.suiteXmlFiles=src/test/resources/Testrunners/testng.xml -Denv="qa"
+
+mvn clean install -Dsurefire.suiteXmlFiles=src/test/resources/Testrunner/testng.xml -Denv="qa"

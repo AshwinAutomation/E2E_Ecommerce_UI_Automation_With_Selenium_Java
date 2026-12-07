@@ -124,8 +124,8 @@
 				<version>2.20</version>
 				<configuration>
 				    <suiteXmlFiles>
-                  <!-- <suiteXmlFile>${suiteXmlFiles}</suiteXmlFile>--> 
-                  <suiteXmlFile>src/test/resources/Testrunner/testng.xml</suiteXmlFile>
+                  <suiteXmlFile>${suiteXmlFiles}</suiteXmlFile>
+                <!--   <suiteXmlFile>src/test/resources/Testrunner/testng.xml</suiteXmlFile>--> 
                        
                     </suiteXmlFiles>
 					<argLine>
